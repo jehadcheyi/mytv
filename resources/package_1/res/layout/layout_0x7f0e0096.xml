@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<RelativeLayout android:id="@id/id_0x7f0b0196"
+                android:layout_width="0.0dp"
+                android:layout_height="fill_parent"
+                android:layout_weight="?attr/attr_0x7f0401f2" xmlns:android="http://schemas.android.com/apk/res/android">
+  <androidx.leanback.widget.NonOverlappingView android:id="@id/id_0x7f0b0194"
+                        android:background="?attr/attr_0x7f0401e8"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent" />
+  <androidx.leanback.widget.NonOverlappingFrameLayout android:id="@id/id_0x7f0b018a"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent">
+    <androidx.leanback.widget.VerticalGridView android:id="@id/id_0x7f0b0192"
+                          style="?attr/attr_0x7f0401f1" />
+  </androidx.leanback.widget.NonOverlappingFrameLayout>
+</RelativeLayout>

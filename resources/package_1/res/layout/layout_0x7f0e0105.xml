@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<RelativeLayout android:id="@id/id_0x7f0b0322"
+                android:layout_width="fill_parent"
+                android:layout_height="128.0dp" xmlns:android="http://schemas.android.com/apk/res/android">
+  <include android:layout_width="@dimen/dimen_0x7f0702be"
+           android:layout_height="@dimen/dimen_0x7f0702bd"
+           layout="@layout/layout_0x7f0e010a" />
+  <include android:layout_width="48.0dp"
+           android:layout_height="48.0dp"
+           android:layout_marginLeft="2.0dp"
+           android:layout_marginRight="2.0dp"
+           android:layout_alignParentRight="true"
+           android:layout_alignParentEnd="true"
+           layout="@layout/layout_0x7f0e0104" />
+  <include android:layout_gravity="fill_vertical"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content"
+           android:layout_marginLeft="@dimen/dimen_0x7f0702be"
+           android:layout_toLeftOf="@id/id_0x7f0b0091"
+           android:layout_marginStart="@dimen/dimen_0x7f0702be"
+           android:layout_toStartOf="@id/id_0x7f0b0091"
+           layout="@layout/layout_0x7f0e010b" />
+  <LinearLayout android:orientation="horizontal"
+                android:id="@id/id_0x7f0b023c"
+                android:layout_width="fill_parent"
+                android:layout_height="48.0dp"
+                android:layout_marginLeft="12.0dp"
+                android:layout_marginRight="12.0dp"
+                android:layout_alignParentBottom="true"
+                android:layoutDirection="ltr" />
+  <ImageView android:id="@id/id_0x7f0b0040"
+             android:background="?android:attr/dividerHorizontal"
+             android:layout_width="fill_parent"
+             android:layout_height="1.0dp"
+             android:layout_above="@id/id_0x7f0b023c" />
+</RelativeLayout>
