@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <style name="style_0x7f1402da" parent="@style/style_0x7f1400e1">
+    <item name="attr_0x7f04045d">id_0x7f0b0098</item>
+    <item name="attr_0x7f04046a">id_0x7f0b016a</item>
+  </style>
+</resources>

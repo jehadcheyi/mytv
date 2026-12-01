@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <style name="style_0x7f14003a" parent="@android:style/TextAppearance.Material.Widget.ActionBar.Menu" />
+  <style name="style_0x7f140044" parent="@android:style/TextAppearance.Material.Widget.Button.Inverse" />
+  <style name="style_0x7f140052" parent="@style/style_0x7f140098" />
+  <style name="style_0x7f140059" parent="@style/style_0x7f140099" />
+  <style name="style_0x7f140098" parent="@style/style_0x7f140096">
+    <item name="attr_0x7f040001">?android:attr/actionBarItemBackground</item>
+    <item name="attr_0x7f04000e">?android:attr/actionMenuTextAppearance</item>
+    <item name="attr_0x7f04000f">?android:attr/actionMenuTextColor</item>
+    <item name="attr_0x7f04001d">?android:attr/actionOverflowButtonStyle</item>
+    <item name="attr_0x7f040106">@drawable/drawable_0x7f080073</item>
+    <item name="attr_0x7f0403cb">?android:attr/ratingBarStyleIndicator</item>
+    <item name="attr_0x7f0403cc">?android:attr/ratingBarStyleSmall</item>
+  </style>
+  <style name="style_0x7f140099" parent="@style/style_0x7f140097">
+    <item name="attr_0x7f040001">?android:attr/actionBarItemBackground</item>
+    <item name="attr_0x7f04000e">?android:attr/actionMenuTextAppearance</item>
+    <item name="attr_0x7f04000f">?android:attr/actionMenuTextColor</item>
+    <item name="attr_0x7f04001d">?android:attr/actionOverflowButtonStyle</item>
+    <item name="attr_0x7f040106">@drawable/drawable_0x7f080073</item>
+    <item name="attr_0x7f0403cb">?android:attr/ratingBarStyleIndicator</item>
+    <item name="attr_0x7f0403cc">?android:attr/ratingBarStyleSmall</item>
+  </style>
+  <style name="style_0x7f1400ae" parent="@android:style/Widget.Material.ActionButton.Overflow" />
+  <style name="style_0x7f1400b4" parent="@android:style/Widget.Material.Button.Borderless.Colored" />
+  <style name="style_0x7f1400b6" parent="@android:style/Widget.Material.Button.Colored">
+    <item name="android:textAppearance">@style/style_0x7f1401b5</item>
+  </style>
+  <style name="style_0x7f1400c0" parent="@android:style/Widget.Material.EditText">
+    <item name="android:breakStrategy">simple</item>
+    <item name="android:hyphenationFrequency">none</item>
+  </style>
+  <style name="style_0x7f1400d5" parent="@android:style/Widget.Material.RatingBar.Indicator" />
+  <style name="style_0x7f1400d6" parent="@android:style/Widget.Material.RatingBar.Small" />
+  <style name="style_0x7f1400dc" parent="@android:style/Widget.Material.Spinner.Underlined" />
+  <style name="style_0x7f1400dd" parent="@android:style/Widget.Material.TextView">
+    <item name="android:breakStrategy">high_quality</item>
+    <item name="android:hyphenationFrequency">none</item>
+  </style>
+  <style name="style_0x7f1400ef" parent="@style/style_0x7f140018">
+    <item name="attr_0x7f040092">?android:attr/colorBackgroundFloating</item>
+  </style>
+  <style name="style_0x7f14037c" parent="@style/style_0x7f1400e7">
+    <item name="android:popupBackground">?attr/attr_0x7f0403ac</item>
+    <item name="android:popupElevation">8.0dp</item>
+  </style>
+  <style name="style_0x7f14037d" parent="@style/style_0x7f1400e8">
+    <item name="android:popupBackground">?attr/attr_0x7f0403ac</item>
+    <item name="android:popupElevation">8.0dp</item>
+  </style>
+</resources>

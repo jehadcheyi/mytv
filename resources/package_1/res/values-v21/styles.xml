@@ -1,0 +1,751 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <style name="style_0x7f140002" parent="">
+    <item name="android:colorAccent">#ffffff00</item>
+  </style>
+  <style name="style_0x7f140008" parent="@style/style_0x7f140293">
+    <item name="android:background">?attr/attr_0x7f040401</item>
+  </style>
+  <style name="style_0x7f140009" parent="@style/style_0x7f140192">
+    <item name="android:textSize">@dimen/dimen_0x7f070057</item>
+    <item name="android:textColor">@android:color/white</item>
+    <item name="android:fontFamily">sans-serif-thin</item>
+  </style>
+  <style name="style_0x7f14001e" parent="@android:style/TextAppearance.Material" />
+  <style name="style_0x7f14001f" parent="@android:style/TextAppearance.Material.Body1" />
+  <style name="style_0x7f140020" parent="@android:style/TextAppearance.Material.Body2" />
+  <style name="style_0x7f140021" parent="@android:style/TextAppearance.Material.Button" />
+  <style name="style_0x7f140022" parent="@android:style/TextAppearance.Material.Caption" />
+  <style name="style_0x7f140023" parent="@android:style/TextAppearance.Material.Display1" />
+  <style name="style_0x7f140024" parent="@android:style/TextAppearance.Material.Display2" />
+  <style name="style_0x7f140025" parent="@android:style/TextAppearance.Material.Display3" />
+  <style name="style_0x7f140026" parent="@android:style/TextAppearance.Material.Display4" />
+  <style name="style_0x7f140027" parent="@android:style/TextAppearance.Material.Headline" />
+  <style name="style_0x7f140028" parent="@android:style/TextAppearance.Material.Inverse" />
+  <style name="style_0x7f140029" parent="@android:style/TextAppearance.Material.Large" />
+  <style name="style_0x7f14002a" parent="@android:style/TextAppearance.Material.Large.Inverse" />
+  <style name="style_0x7f14002b" parent="@android:style/TextAppearance.Material.Widget.PopupMenu.Large" />
+  <style name="style_0x7f14002c" parent="@android:style/TextAppearance.Material.Widget.PopupMenu.Small" />
+  <style name="style_0x7f14002d" parent="@android:style/TextAppearance.Material.Medium" />
+  <style name="style_0x7f14002e" parent="@android:style/TextAppearance.Material.Medium.Inverse" />
+  <style name="style_0x7f14002f" parent="@android:style/TextAppearance.Material.Menu" />
+  <style name="style_0x7f140031" parent="@android:style/TextAppearance.Material.SearchResult.Subtitle" />
+  <style name="style_0x7f140032" parent="@android:style/TextAppearance.Material.SearchResult.Title" />
+  <style name="style_0x7f140033" parent="@android:style/TextAppearance.Material.Small" />
+  <style name="style_0x7f140034" parent="@android:style/TextAppearance.Material.Small.Inverse" />
+  <style name="style_0x7f140035" parent="@android:style/TextAppearance.Material.Subhead" />
+  <style name="style_0x7f140037" parent="@android:style/TextAppearance.Material.Title" />
+  <style name="style_0x7f14003b" parent="@android:style/TextAppearance.Material.Widget.ActionBar.Subtitle" />
+  <style name="style_0x7f14003c" parent="@android:style/TextAppearance.Material.Widget.ActionBar.Subtitle.Inverse" />
+  <style name="style_0x7f14003d" parent="@android:style/TextAppearance.Material.Widget.ActionBar.Title" />
+  <style name="style_0x7f14003e" parent="@android:style/TextAppearance.Material.Widget.ActionBar.Title.Inverse" />
+  <style name="style_0x7f14003f" parent="@android:style/TextAppearance.Material.Widget.ActionMode.Subtitle" />
+  <style name="style_0x7f140040" parent="@android:style/TextAppearance.Material.Widget.ActionMode.Title" />
+  <style name="style_0x7f140041" parent="@android:style/TextAppearance.Material.Widget.Button" />
+  <style name="style_0x7f140046" parent="@style/style_0x7f14018d">
+    <item name="android:textSize">@dimen/dimen_0x7f070047</item>
+    <item name="android:textColor">?android:attr/textColorSecondary</item>
+    <item name="android:fontFamily">sans-serif-medium</item>
+  </style>
+  <style name="style_0x7f140047" parent="@android:style/TextAppearance.Material.Widget.PopupMenu.Large" />
+  <style name="style_0x7f140048" parent="@android:style/TextAppearance.Material.Widget.PopupMenu.Small" />
+  <style name="style_0x7f140049" parent="@android:style/TextAppearance.Material.Button" />
+  <style name="style_0x7f14004a" parent="@android:style/TextAppearance.Material.Widget.TextView.SpinnerItem" />
+  <style name="style_0x7f14004b" parent="@style/style_0x7f14018d">
+    <item name="android:textSize">@dimen/dimen_0x7f0701ff</item>
+    <item name="android:textStyle">bold</item>
+    <item name="android:textColor">?attr/attr_0x7f0400df</item>
+    <item name="android:textAllCaps">false</item>
+    <item name="android:fontFamily">sans-serif-medium</item>
+    <item name="android:letterSpacing">0.08928572</item>
+    <item name="attr_0x7f0401ba">sans-serif-medium</item>
+  </style>
+  <style name="style_0x7f14004c" parent="@style/style_0x7f140190">
+    <item name="android:textSize">14.0sp</item>
+    <item name="android:textStyle">bold</item>
+    <item name="android:textAllCaps">true</item>
+    <item name="android:fontFamily">sans-serif-medium</item>
+    <item name="android:letterSpacing">0.08928572</item>
+    <item name="attr_0x7f0401ba">sans-serif-medium</item>
+  </style>
+  <style name="style_0x7f14004d" parent="@style/style_0x7f1401a7">
+    <item name="android:textSize">20.0sp</item>
+    <item name="android:textStyle">bold</item>
+    <item name="android:textAllCaps">false</item>
+    <item name="android:fontFamily">sans-serif-medium</item>
+    <item name="android:letterSpacing">0.0125</item>
+    <item name="attr_0x7f0401ba">sans-serif-medium</item>
+  </style>
+  <style name="style_0x7f14004e" parent="@style/style_0x7f1401a5">
+    <item name="android:textSize">14.0sp</item>
+    <item name="android:textStyle">bold</item>
+    <item name="android:textAllCaps">false</item>
+    <item name="android:fontFamily">sans-serif-medium</item>
+    <item name="android:letterSpacing">0.007142857</item>
+    <item name="attr_0x7f0401ba">sans-serif-medium</item>
+  </style>
+  <style name="style_0x7f140050" parent="@android:style/TextAppearance.Material.Widget.ActionBar.Subtitle" />
+  <style name="style_0x7f140051" parent="@android:style/TextAppearance.Material.Widget.ActionBar.Title" />
+  <style name="style_0x7f140052" parent="@style/style_0x7f14008c" />
+  <style name="style_0x7f140054" parent="@style/style_0x7f14008d" />
+  <style name="style_0x7f140059" parent="@style/style_0x7f14008e" />
+  <style name="style_0x7f14005b" parent="@style/style_0x7f14008f" />
+  <style name="style_0x7f140060" parent="@style/style_0x7f140090" />
+  <style name="style_0x7f140063" parent="@style/style_0x7f140091" />
+  <style name="style_0x7f140069" parent="@style/style_0x7f140092" />
+  <style name="style_0x7f14006d" parent="@style/style_0x7f140093" />
+  <style name="style_0x7f140077" parent="@style/style_0x7f140094" />
+  <style name="style_0x7f14007a" parent="@style/style_0x7f140089">
+    <item name="android:windowBackground">@drawable/drawable_0x7f0801e7</item>
+  </style>
+  <style name="style_0x7f14007c" parent="@android:style/Theme.Material.Dialog.Alert">
+    <item name="android:buttonBarButtonStyle">@style/style_0x7f140344</item>
+  </style>
+  <style name="style_0x7f14007d" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+    <item name="android:buttonBarButtonStyle">@style/style_0x7f140344</item>
+  </style>
+  <style name="style_0x7f14007f" parent="@style/style_0x7f140080">
+    <item name="android:colorBackground">@color/color_0x7f060048</item>
+    <item name="android:buttonBarButtonStyle">?attr/attr_0x7f040083</item>
+    <item name="android:timePickerDialogTheme">@style/style_0x7f14026f</item>
+    <item name="android:datePickerDialogTheme">@style/style_0x7f14026f</item>
+    <item name="attr_0x7f040002">@style/style_0x7f14026c</item>
+    <item name="attr_0x7f040003">@dimen/dimen_0x7f0702b2</item>
+    <item name="attr_0x7f040005">@style/style_0x7f14032c</item>
+    <item name="attr_0x7f040009">@style/style_0x7f140263</item>
+    <item name="attr_0x7f04001e">@style/style_0x7f14037e</item>
+    <item name="attr_0x7f04002a">@style/style_0x7f140270</item>
+    <item name="attr_0x7f040035">@style/style_0x7f14032f</item>
+    <item name="attr_0x7f040066">@style/style_0x7f140342</item>
+    <item name="attr_0x7f040068">@style/style_0x7f140338</item>
+    <item name="attr_0x7f040069">@style/style_0x7f14026b</item>
+    <item name="attr_0x7f040083">@style/style_0x7f140342</item>
+    <item name="attr_0x7f04009f">@style/style_0x7f140356</item>
+    <item name="attr_0x7f0400d7">?attr/attr_0x7f0400e9</item>
+    <item name="attr_0x7f0400dd">@color/color_0x7f060049</item>
+    <item name="attr_0x7f0400e4">@color/color_0x7f06004f</item>
+    <item name="attr_0x7f0400e5">@color/color_0x7f060050</item>
+    <item name="attr_0x7f0401a1">@style/style_0x7f14035b</item>
+    <item name="attr_0x7f0402e2">@style/style_0x7f14037d</item>
+    <item name="attr_0x7f0402ee">@style/style_0x7f140274</item>
+    <item name="attr_0x7f0402f6">@style/style_0x7f14027c</item>
+    <item name="attr_0x7f040300">@style/style_0x7f14035f</item>
+    <item name="attr_0x7f040301">@style/style_0x7f14027b</item>
+    <item name="attr_0x7f040308">@style/style_0x7f140282</item>
+    <item name="attr_0x7f040352">@style/style_0x7f14037a</item>
+    <item name="attr_0x7f0403ad">@style/style_0x7f14037b</item>
+    <item name="attr_0x7f0403c8">@style/style_0x7f140357</item>
+    <item name="attr_0x7f040429">@style/style_0x7f140347</item>
+    <item name="attr_0x7f04042a">@style/style_0x7f140382</item>
+    <item name="attr_0x7f04042b">@style/style_0x7f140384</item>
+    <item name="attr_0x7f040457">@style/style_0x7f140358</item>
+    <item name="attr_0x7f040472">@style/style_0x7f140385</item>
+    <item name="attr_0x7f040485">?attr/attr_0x7f04048f</item>
+    <item name="attr_0x7f04048e">?attr/attr_0x7f04048f</item>
+    <item name="attr_0x7f040495">@style/style_0x7f14038c</item>
+    <item name="attr_0x7f0404c0">@style/style_0x7f14039c</item>
+    <item name="attr_0x7f0404e5">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+  </style>
+  <style name="style_0x7f140083" parent="@style/style_0x7f140084">
+    <item name="android:colorBackground">@color/color_0x7f060055</item>
+    <item name="android:buttonBarButtonStyle">?attr/attr_0x7f040083</item>
+    <item name="android:timePickerDialogTheme">@style/style_0x7f14026f</item>
+    <item name="android:datePickerDialogTheme">@style/style_0x7f14026f</item>
+    <item name="attr_0x7f040002">@style/style_0x7f140272</item>
+    <item name="attr_0x7f040003">@dimen/dimen_0x7f0702b2</item>
+    <item name="attr_0x7f040005">@style/style_0x7f14035c</item>
+    <item name="attr_0x7f04001e">@style/style_0x7f14037e</item>
+    <item name="attr_0x7f04002a">@style/style_0x7f140270</item>
+    <item name="attr_0x7f040035">@style/style_0x7f14032d</item>
+    <item name="attr_0x7f040066">@style/style_0x7f140342</item>
+    <item name="attr_0x7f040068">@style/style_0x7f140338</item>
+    <item name="attr_0x7f040069">@style/style_0x7f14026b</item>
+    <item name="attr_0x7f040083">@style/style_0x7f140342</item>
+    <item name="attr_0x7f04009f">@style/style_0x7f140356</item>
+    <item name="attr_0x7f0400d7">?attr/attr_0x7f0400e9</item>
+    <item name="attr_0x7f0400dd">@color/color_0x7f060056</item>
+    <item name="attr_0x7f0400e4">@color/color_0x7f06005c</item>
+    <item name="attr_0x7f0400e5">@color/color_0x7f06005d</item>
+    <item name="attr_0x7f0401a1">@style/style_0x7f14035b</item>
+    <item name="attr_0x7f0402e2">@style/style_0x7f14037d</item>
+    <item name="attr_0x7f0402ee">@style/style_0x7f140274</item>
+    <item name="attr_0x7f0402f6">@style/style_0x7f14027c</item>
+    <item name="attr_0x7f040300">@style/style_0x7f14035f</item>
+    <item name="attr_0x7f040301">@style/style_0x7f14027b</item>
+    <item name="attr_0x7f040308">@style/style_0x7f140282</item>
+    <item name="attr_0x7f040352">@style/style_0x7f14037a</item>
+    <item name="attr_0x7f0403ad">@style/style_0x7f14037b</item>
+    <item name="attr_0x7f0403c8">@style/style_0x7f140357</item>
+    <item name="attr_0x7f040429">@style/style_0x7f140347</item>
+    <item name="attr_0x7f04042a">@style/style_0x7f140382</item>
+    <item name="attr_0x7f04042b">@style/style_0x7f140384</item>
+    <item name="attr_0x7f040457">@style/style_0x7f140358</item>
+    <item name="attr_0x7f040472">@style/style_0x7f140385</item>
+    <item name="attr_0x7f040485">?attr/attr_0x7f04048f</item>
+    <item name="attr_0x7f04048e">?attr/attr_0x7f04048f</item>
+    <item name="attr_0x7f040495">@style/style_0x7f14038c</item>
+    <item name="attr_0x7f0404c0">@style/style_0x7f14039c</item>
+    <item name="attr_0x7f0404e5">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+  </style>
+  <style name="style_0x7f14008c" parent="@style/style_0x7f14009f">
+    <item name="android:colorControlNormal">?attr/attr_0x7f0400dc</item>
+    <item name="android:colorControlActivated">?attr/attr_0x7f0400da</item>
+    <item name="android:colorButtonNormal">?attr/attr_0x7f0400d9</item>
+    <item name="android:colorControlHighlight">?attr/attr_0x7f0400db</item>
+    <item name="android:colorPrimary">?attr/attr_0x7f0400e4</item>
+    <item name="android:colorPrimaryDark">?attr/attr_0x7f0400e5</item>
+    <item name="android:colorAccent">?attr/attr_0x7f0400d7</item>
+    <item name="attr_0x7f040000">?android:attr/actionBarDivider</item>
+    <item name="attr_0x7f040001">@drawable/drawable_0x7f080062</item>
+    <item name="attr_0x7f040003">?android:attr/actionBarSize</item>
+    <item name="attr_0x7f04000b">?android:attr/actionButtonStyle</item>
+    <item name="attr_0x7f040010">?android:attr/actionModeBackground</item>
+    <item name="attr_0x7f040012">?android:attr/actionModeCloseDrawable</item>
+    <item name="attr_0x7f040066">?android:attr/borderlessButtonStyle</item>
+    <item name="attr_0x7f04008d">?android:attr/buttonStyle</item>
+    <item name="attr_0x7f04008e">?android:attr/buttonStyleSmall</item>
+    <item name="attr_0x7f04009f">?android:attr/checkboxStyle</item>
+    <item name="attr_0x7f0400a9">?android:attr/checkedTextViewStyle</item>
+    <item name="attr_0x7f04014b">?android:attr/dividerHorizontal</item>
+    <item name="attr_0x7f04014d">?android:attr/dividerVertical</item>
+    <item name="attr_0x7f040163">@drawable/drawable_0x7f080075</item>
+    <item name="attr_0x7f040164">?android:attr/editTextColor</item>
+    <item name="attr_0x7f040214">?android:attr/homeAsUpIndicator</item>
+    <item name="attr_0x7f0402db">?android:attr/listChoiceBackgroundIndicator</item>
+    <item name="attr_0x7f0402e5">?android:attr/listPreferredItemHeightSmall</item>
+    <item name="attr_0x7f0403c8">?android:attr/radioButtonStyle</item>
+    <item name="attr_0x7f0403ca">?android:attr/ratingBarStyle</item>
+    <item name="attr_0x7f040400">?android:attr/selectableItemBackground</item>
+    <item name="attr_0x7f040401">?android:attr/selectableItemBackgroundBorderless</item>
+    <item name="attr_0x7f04042f">?android:attr/spinnerStyle</item>
+    <item name="attr_0x7f040485">?android:attr/textAppearanceLargePopupMenu</item>
+    <item name="attr_0x7f04048e">?android:attr/textAppearanceSmallPopupMenu</item>
+  </style>
+  <style name="style_0x7f14008d" parent="@style/style_0x7f1400a0">
+    <item name="android:windowElevation">@dimen/dimen_0x7f07002f</item>
+  </style>
+  <style name="style_0x7f14008e" parent="@style/style_0x7f1400a1">
+    <item name="android:colorControlNormal">?attr/attr_0x7f0400dc</item>
+    <item name="android:colorControlActivated">?attr/attr_0x7f0400da</item>
+    <item name="android:colorButtonNormal">?attr/attr_0x7f0400d9</item>
+    <item name="android:colorControlHighlight">?attr/attr_0x7f0400db</item>
+    <item name="android:colorPrimary">?attr/attr_0x7f0400e4</item>
+    <item name="android:colorPrimaryDark">?attr/attr_0x7f0400e5</item>
+    <item name="android:colorAccent">?attr/attr_0x7f0400d7</item>
+    <item name="attr_0x7f040000">?android:attr/actionBarDivider</item>
+    <item name="attr_0x7f040001">@drawable/drawable_0x7f080062</item>
+    <item name="attr_0x7f040003">?android:attr/actionBarSize</item>
+    <item name="attr_0x7f04000b">?android:attr/actionButtonStyle</item>
+    <item name="attr_0x7f040010">?android:attr/actionModeBackground</item>
+    <item name="attr_0x7f040012">?android:attr/actionModeCloseDrawable</item>
+    <item name="attr_0x7f040066">?android:attr/borderlessButtonStyle</item>
+    <item name="attr_0x7f04008d">?android:attr/buttonStyle</item>
+    <item name="attr_0x7f04008e">?android:attr/buttonStyleSmall</item>
+    <item name="attr_0x7f04009f">?android:attr/checkboxStyle</item>
+    <item name="attr_0x7f0400a9">?android:attr/checkedTextViewStyle</item>
+    <item name="attr_0x7f04014b">?android:attr/dividerHorizontal</item>
+    <item name="attr_0x7f04014d">?android:attr/dividerVertical</item>
+    <item name="attr_0x7f040163">@drawable/drawable_0x7f080075</item>
+    <item name="attr_0x7f040164">?android:attr/editTextColor</item>
+    <item name="attr_0x7f040214">?android:attr/homeAsUpIndicator</item>
+    <item name="attr_0x7f0402db">?android:attr/listChoiceBackgroundIndicator</item>
+    <item name="attr_0x7f0402e5">?android:attr/listPreferredItemHeightSmall</item>
+    <item name="attr_0x7f0403c8">?android:attr/radioButtonStyle</item>
+    <item name="attr_0x7f0403ca">?android:attr/ratingBarStyle</item>
+    <item name="attr_0x7f040400">?android:attr/selectableItemBackground</item>
+    <item name="attr_0x7f040401">?android:attr/selectableItemBackgroundBorderless</item>
+    <item name="attr_0x7f04042f">?android:attr/spinnerStyle</item>
+    <item name="attr_0x7f040485">?android:attr/textAppearanceLargePopupMenu</item>
+    <item name="attr_0x7f04048e">?android:attr/textAppearanceSmallPopupMenu</item>
+  </style>
+  <style name="style_0x7f14008f" parent="@style/style_0x7f1400a2">
+    <item name="android:windowElevation">@dimen/dimen_0x7f07002f</item>
+  </style>
+  <style name="style_0x7f140090" parent="@style/style_0x7f14007f">
+    <item name="android:alertDialogTheme">@style/style_0x7f140271</item>
+  </style>
+  <style name="style_0x7f140091" parent="@style/style_0x7f140081">
+    <item name="android:alertDialogTheme">@style/style_0x7f140271</item>
+  </style>
+  <style name="style_0x7f140092" parent="@style/style_0x7f140083">
+    <item name="android:alertDialogTheme">@style/style_0x7f140273</item>
+  </style>
+  <style name="style_0x7f140093" parent="@style/style_0x7f140086">
+    <item name="android:alertDialogTheme">@style/style_0x7f140273</item>
+  </style>
+  <style name="style_0x7f140094" parent="@style/style_0x7f1400a3">
+    <item name="android:windowElevation">@dimen/dimen_0x7f07002f</item>
+  </style>
+  <style name="style_0x7f140095" parent="@style/style_0x7f140088">
+    <item name="android:statusBarColor">@android:color/transparent</item>
+  </style>
+  <style name="style_0x7f1400aa" parent="@android:style/Widget.Material.ActionBar.TabText" />
+  <style name="style_0x7f1400ab" parent="@android:style/Widget.Material.ActionBar.TabView" />
+  <style name="style_0x7f1400ac" parent="@android:style/Widget.Material.ActionButton" />
+  <style name="style_0x7f1400ad" parent="@android:style/Widget.Material.ActionButton.CloseMode">
+    <item name="android:minWidth">56.0dp</item>
+  </style>
+  <style name="style_0x7f1400ae" parent="@android:style/Widget.Material.ActionButton.Overflow">
+    <item name="android:src">@null</item>
+    <item name="attr_0x7f040431">@drawable/drawable_0x7f08007d</item>
+  </style>
+  <style name="style_0x7f1400b1" parent="@android:style/Widget.Material.AutoCompleteTextView">
+    <item name="android:background">?attr/attr_0x7f040163</item>
+  </style>
+  <style name="style_0x7f1400b2" parent="@android:style/Widget.Material.Button" />
+  <style name="style_0x7f1400b3" parent="@android:style/Widget.Material.Button.Borderless" />
+  <style name="style_0x7f1400b4" parent="@android:style/Widget.Material.Button.Borderless.Colored">
+    <item name="android:textColor">@color/color_0x7f060003</item>
+  </style>
+  <style name="style_0x7f1400b7" parent="@android:style/Widget.Material.Button.Small" />
+  <style name="style_0x7f1400b8" parent="@android:style/Widget.Material.ButtonBar" />
+  <style name="style_0x7f1400ba" parent="@android:style/Widget.Material.CompoundButton.CheckBox" />
+  <style name="style_0x7f1400bb" parent="@android:style/Widget.Material.CompoundButton.RadioButton" />
+  <style name="style_0x7f1400bf" parent="@android:style/Widget.Material.DropDownItem.Spinner" />
+  <style name="style_0x7f1400c0" parent="@android:style/Widget.Material.EditText">
+    <item name="android:background">?attr/attr_0x7f040163</item>
+  </style>
+  <style name="style_0x7f1400c1" parent="@android:style/Widget.Material.ImageButton" />
+  <style name="style_0x7f1400c5" parent="@android:style/Widget.Material.Light.ActionBar.TabText" />
+  <style name="style_0x7f1400c6" parent="@android:style/Widget.Material.Light.ActionBar.TabText" />
+  <style name="style_0x7f1400c7" parent="@android:style/Widget.Material.Light.ActionBar.TabView" />
+  <style name="style_0x7f1400c8" parent="@android:style/Widget.Material.Light.PopupMenu" />
+  <style name="style_0x7f1400c9" parent="@style/style_0x7f1400c8">
+    <item name="android:dropDownHorizontalOffset">-4.0dp</item>
+    <item name="android:overlapAnchor">true</item>
+  </style>
+  <style name="style_0x7f1400cb" parent="@android:style/Widget.Material.ListPopupWindow" />
+  <style name="style_0x7f1400cc" parent="@android:style/Widget.Material.ListView" />
+  <style name="style_0x7f1400cd" parent="@android:style/Widget.Material.ListView.DropDown" />
+  <style name="style_0x7f1400ce" parent="@style/style_0x7f1400cc" />
+  <style name="style_0x7f1400cf" parent="@android:style/Widget.Material.PopupMenu" />
+  <style name="style_0x7f1400d0" parent="@style/style_0x7f1400cf">
+    <item name="android:dropDownHorizontalOffset">-4.0dp</item>
+    <item name="android:overlapAnchor">true</item>
+  </style>
+  <style name="style_0x7f1400d2" parent="@android:style/Widget.Material.ProgressBar" />
+  <style name="style_0x7f1400d3" parent="@android:style/Widget.Material.ProgressBar.Horizontal" />
+  <style name="style_0x7f1400d4" parent="@android:style/Widget.Material.RatingBar" />
+  <style name="style_0x7f1400d9" parent="@android:style/Widget.Material.SeekBar" />
+  <style name="style_0x7f1400db" parent="@android:style/Widget.Material.Spinner" />
+  <style name="style_0x7f1400dd" parent="@android:style/Widget.Material.TextView" />
+  <style name="style_0x7f1400de" parent="@android:style/Widget.Material.TextView.SpinnerItem" />
+  <style name="style_0x7f1400e0" parent="@android:style/Widget.Material.Toolbar.Button.Navigation" />
+  <style name="style_0x7f1400e2" parent="@style/style_0x7f140291">
+    <item name="android:textAppearance">?attr/attr_0x7f04048f</item>
+    <item name="android:background">@null</item>
+    <item name="android:paddingLeft">16.0dp</item>
+    <item name="android:paddingTop">17.0dp</item>
+    <item name="android:paddingRight">16.0dp</item>
+    <item name="android:paddingBottom">17.0dp</item>
+    <item name="android:dropDownVerticalOffset">@dimen/dimen_0x7f070255</item>
+    <item name="android:paddingStart">16.0dp</item>
+    <item name="android:paddingEnd">16.0dp</item>
+    <item name="android:popupElevation">@dimen/dimen_0x7f070254</item>
+    <item name="attr_0x7f040175">true</item>
+    <item name="attr_0x7f040176">true</item>
+  </style>
+  <style name="style_0x7f1400e3" parent="@android:style/Widget.Material.CheckedTextView" />
+  <style name="style_0x7f1400e4" parent="@android:style/Widget">
+    <item name="android:textAppearance">?attr/attr_0x7f04047c</item>
+    <item name="android:textColor">@color/color_0x7f0600ff</item>
+    <item name="android:focusable">true</item>
+    <item name="android:clickable">true</item>
+    <item name="android:text">@null</item>
+    <item name="android:includeFontPadding">false</item>
+    <item name="android:checkable">false</item>
+    <item name="android:stateListAnimator">@animator/animator_0x7f02001f</item>
+    <item name="attr_0x7f0400a2">@drawable/drawable_0x7f080181</item>
+    <item name="attr_0x7f0400a7">true</item>
+    <item name="attr_0x7f0400ab">@color/color_0x7f0600fc</item>
+    <item name="attr_0x7f0400ad">6.0dp</item>
+    <item name="attr_0x7f0400af">@null</item>
+    <item name="attr_0x7f0400b1">24.0dp</item>
+    <item name="attr_0x7f0400b3">true</item>
+    <item name="attr_0x7f0400b4">32.0dp</item>
+    <item name="attr_0x7f0400b5">48.0dp</item>
+    <item name="attr_0x7f0400ba">4.0dp</item>
+    <item name="attr_0x7f0400bb">?attr/attr_0x7f0400e3</item>
+    <item name="attr_0x7f0400bc">0.0dp</item>
+    <item name="attr_0x7f0400be">@color/color_0x7f0600fe</item>
+    <item name="attr_0x7f0400c7">@drawable/drawable_0x7f080182</item>
+    <item name="attr_0x7f0400c9">2.0dp</item>
+    <item name="attr_0x7f0400ca">18.0dp</item>
+    <item name="attr_0x7f0400cb">2.0dp</item>
+    <item name="attr_0x7f0400cc">@color/color_0x7f0600fd</item>
+    <item name="attr_0x7f0400cd">true</item>
+    <item name="attr_0x7f040175">true</item>
+    <item name="attr_0x7f040176">true</item>
+    <item name="attr_0x7f040177">true</item>
+    <item name="attr_0x7f04021a">0.0dp</item>
+    <item name="attr_0x7f04021f">0.0dp</item>
+    <item name="attr_0x7f0403de">@color/color_0x7f060113</item>
+    <item name="attr_0x7f040406">?attr/attr_0x7f04040a</item>
+    <item name="attr_0x7f040409">@style/style_0x7f140178</item>
+    <item name="attr_0x7f040493">6.0dp</item>
+    <item name="attr_0x7f040497">8.0dp</item>
+  </style>
+  <style name="style_0x7f1400e7" parent="@style/style_0x7f1402bc">
+    <item name="android:overlapAnchor">true</item>
+  </style>
+  <style name="style_0x7f1400e8" parent="@style/style_0x7f1402b8">
+    <item name="android:popupBackground">?attr/attr_0x7f0403ac</item>
+    <item name="android:dropDownVerticalOffset">1.0dp</item>
+    <item name="android:popupElevation">8.0dp</item>
+  </style>
+  <style name="style_0x7f140120" parent="@android:style/Widget.DeviceDefault.DatePicker">
+    <item name="android:headerBackground">?attr/attr_0x7f0400e4</item>
+    <item name="android:headerMonthTextAppearance">@style/style_0x7f140278</item>
+    <item name="android:headerDayOfMonthTextAppearance">@style/style_0x7f140279</item>
+    <item name="android:headerYearTextAppearance">@style/style_0x7f140278</item>
+    <item name="android:calendarTextColor">?attr/attr_0x7f0400e3</item>
+    <item name="android:datePickerMode">calendar</item>
+    <item name="attr_0x7f040048">@dimen/dimen_0x7f0701fa</item>
+    <item name="attr_0x7f04004b">@dimen/dimen_0x7f0701fa</item>
+    <item name="attr_0x7f040406">?attr/attr_0x7f040408</item>
+  </style>
+  <style name="style_0x7f140121" parent="@android:style/Widget.DeviceDefault.DatePicker">
+    <item name="android:datePickerMode">spinner</item>
+    <item name="attr_0x7f040048">@dimen/dimen_0x7f0701fa</item>
+    <item name="attr_0x7f04004b">@dimen/dimen_0x7f0701fa</item>
+    <item name="attr_0x7f040406">?attr/attr_0x7f040408</item>
+  </style>
+  <style name="style_0x7f140129" parent="@style/style_0x7f140132" />
+  <style name="style_0x7f14012a" parent="@style/style_0x7f140133" />
+  <style name="style_0x7f14012f" parent="">
+    <item name="android:colorControlNormal">?attr/attr_0x7f0400dc</item>
+    <item name="android:colorControlActivated">?attr/attr_0x7f0400da</item>
+    <item name="android:colorButtonNormal">?attr/attr_0x7f0400d9</item>
+    <item name="android:colorControlHighlight">?attr/attr_0x7f0400db</item>
+    <item name="android:colorPrimary">?attr/attr_0x7f0400e4</item>
+    <item name="android:colorPrimaryDark">?attr/attr_0x7f0400e5</item>
+    <item name="android:colorAccent">?attr/attr_0x7f0400d7</item>
+  </style>
+  <style name="style_0x7f140130" parent="@style/style_0x7f14012f" />
+  <style name="style_0x7f140131" parent="@style/style_0x7f14012f" />
+  <style name="style_0x7f140132" parent="@android:style/Theme.Material.NoActionBar">
+    <item name="android:textColorHintInverse">@color/color_0x7f060009</item>
+    <item name="android:textColorHint">@color/color_0x7f060008</item>
+    <item name="android:textColorLink">?android:attr/colorAccent</item>
+    <item name="android:buttonBarStyle">?attr/attr_0x7f040087</item>
+    <item name="android:buttonBarButtonStyle">?attr/attr_0x7f040083</item>
+    <item name="android:textColorLinkInverse">?android:attr/colorAccent</item>
+  </style>
+  <style name="style_0x7f140133" parent="@android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:textColorHintInverse">@color/color_0x7f060008</item>
+    <item name="android:textColorHint">@color/color_0x7f060009</item>
+    <item name="android:textColorLink">?android:attr/colorAccent</item>
+    <item name="android:buttonBarStyle">?attr/attr_0x7f040087</item>
+    <item name="android:buttonBarButtonStyle">?attr/attr_0x7f040083</item>
+    <item name="android:textColorLinkInverse">?android:attr/colorAccent</item>
+  </style>
+  <style name="style_0x7f1401bd" parent="@android:style/TextAppearance.Material.Notification" />
+  <style name="style_0x7f1401be" parent="@android:style/TextAppearance.Material.Notification.Info" />
+  <style name="style_0x7f1401bf" parent="@style/style_0x7f1401be">
+    <item name="android:textColor">@color/color_0x7f060139</item>
+  </style>
+  <style name="style_0x7f1401c2" parent="@style/style_0x7f1401bd">
+    <item name="android:textColor">@color/color_0x7f060139</item>
+  </style>
+  <style name="style_0x7f1401c3" parent="@android:style/TextAppearance.Material.Notification.Time" />
+  <style name="style_0x7f1401c4" parent="@style/style_0x7f1401c3">
+    <item name="android:textColor">@color/color_0x7f060139</item>
+  </style>
+  <style name="style_0x7f1401c5" parent="@android:style/TextAppearance.Material.Notification.Title" />
+  <style name="style_0x7f1401c6" parent="@style/style_0x7f1401c5">
+    <item name="android:textColor">@color/color_0x7f060130</item>
+  </style>
+  <style name="style_0x7f1401e9" parent="@android:style/TextAppearance.Material" />
+  <style name="style_0x7f1401ea" parent="@style/style_0x7f14004b">
+    <item name="android:textStyle">normal</item>
+    <item name="android:fontFamily">sans-serif-medium</item>
+    <item name="attr_0x7f0401ba">sans-serif-medium</item>
+  </style>
+  <style name="style_0x7f1401eb" parent="@style/style_0x7f14018f">
+    <item name="android:textSize">16.0sp</item>
+    <item name="android:textStyle">normal</item>
+    <item name="android:textAllCaps">false</item>
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:letterSpacing">0.03125</item>
+    <item name="attr_0x7f0401ba">sans-serif</item>
+  </style>
+  <style name="style_0x7f1401ec" parent="@style/style_0x7f14018e">
+    <item name="android:textSize">14.0sp</item>
+    <item name="android:textStyle">normal</item>
+    <item name="android:textAllCaps">false</item>
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:letterSpacing">0.017857144</item>
+    <item name="attr_0x7f0401ba">sans-serif</item>
+  </style>
+  <style name="style_0x7f1401ed" parent="@style/style_0x7f14004c">
+    <item name="android:textStyle">normal</item>
+    <item name="android:fontFamily">sans-serif-medium</item>
+    <item name="attr_0x7f0401ba">sans-serif-medium</item>
+  </style>
+  <style name="style_0x7f1401ee" parent="@style/style_0x7f140191">
+    <item name="android:textSize">12.0sp</item>
+    <item name="android:textStyle">normal</item>
+    <item name="android:textAllCaps">false</item>
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:letterSpacing">0.033333335</item>
+    <item name="attr_0x7f0401ba">sans-serif</item>
+  </style>
+  <style name="style_0x7f1401f0" parent="@style/style_0x7f140195">
+    <item name="android:textSize">96.0sp</item>
+    <item name="android:textStyle">normal</item>
+    <item name="android:textAllCaps">false</item>
+    <item name="android:fontFamily">sans-serif-light</item>
+    <item name="android:letterSpacing">-0.015625</item>
+    <item name="attr_0x7f0401ba">sans-serif-light</item>
+  </style>
+  <style name="style_0x7f1401f1" parent="@style/style_0x7f140194">
+    <item name="android:textSize">60.0sp</item>
+    <item name="android:textStyle">normal</item>
+    <item name="android:textAllCaps">false</item>
+    <item name="android:fontFamily">sans-serif-light</item>
+    <item name="android:letterSpacing">-0.008333334</item>
+    <item name="attr_0x7f0401ba">sans-serif-light</item>
+  </style>
+  <style name="style_0x7f1401f2" parent="@style/style_0x7f140193">
+    <item name="android:textSize">48.0sp</item>
+    <item name="android:textStyle">normal</item>
+    <item name="android:textAllCaps">false</item>
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:letterSpacing">0.0</item>
+    <item name="attr_0x7f0401ba">sans-serif</item>
+  </style>
+  <style name="style_0x7f1401f3" parent="@style/style_0x7f140192">
+    <item name="android:textSize">34.0sp</item>
+    <item name="android:textStyle">normal</item>
+    <item name="android:textAllCaps">false</item>
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:letterSpacing">0.007352941</item>
+    <item name="attr_0x7f0401ba">sans-serif</item>
+  </style>
+  <style name="style_0x7f1401f4" parent="@style/style_0x7f140196">
+    <item name="android:textSize">24.0sp</item>
+    <item name="android:textStyle">normal</item>
+    <item name="android:textAllCaps">false</item>
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:letterSpacing">0.0</item>
+    <item name="attr_0x7f0401ba">sans-serif</item>
+  </style>
+  <style name="style_0x7f1401f5" parent="@style/style_0x7f14004d">
+    <item name="android:textStyle">normal</item>
+    <item name="android:fontFamily">sans-serif-medium</item>
+    <item name="attr_0x7f0401ba">sans-serif-medium</item>
+  </style>
+  <style name="style_0x7f1401f6" parent="@style/style_0x7f14018d">
+    <item name="android:textSize">10.0sp</item>
+    <item name="android:textStyle">normal</item>
+    <item name="android:textAllCaps">true</item>
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:letterSpacing">0.16666667</item>
+    <item name="attr_0x7f0401ba">sans-serif</item>
+  </style>
+  <style name="style_0x7f1401f7" parent="@style/style_0x7f1401a5">
+    <item name="android:textSize">16.0sp</item>
+    <item name="android:textStyle">normal</item>
+    <item name="android:textAllCaps">false</item>
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:letterSpacing">0.009375</item>
+    <item name="attr_0x7f0401ba">sans-serif</item>
+  </style>
+  <style name="style_0x7f1401f8" parent="@style/style_0x7f14004e">
+    <item name="android:textStyle">normal</item>
+    <item name="android:fontFamily">sans-serif-medium</item>
+    <item name="attr_0x7f0401ba">sans-serif-medium</item>
+  </style>
+  <style name="style_0x7f14021b" parent="@style/style_0x7f14021a">
+    <item name="android:windowEnterTransition">@transition/transition_0x7f160000</item>
+    <item name="android:windowReturnTransition">@transition/transition_0x7f160004</item>
+  </style>
+  <style name="style_0x7f14021c" parent="@style/style_0x7f14021a">
+    <item name="android:windowEnterTransition">@transition/transition_0x7f160005</item>
+    <item name="android:windowSharedElementEnterTransition">@transition/transition_0x7f16000b</item>
+    <item name="android:windowReturnTransition">@transition/transition_0x7f160006</item>
+    <item name="android:windowSharedElementReturnTransition">@transition/transition_0x7f16000c</item>
+  </style>
+  <style name="style_0x7f14021d" parent="@style/style_0x7f14021c">
+    <item name="android:windowSharedElementEnterTransition">@null</item>
+    <item name="android:windowSharedElementReturnTransition">@null</item>
+  </style>
+  <style name="style_0x7f140220" parent="@style/style_0x7f14021e">
+    <item name="android:windowEnterTransition">@transition/transition_0x7f160009</item>
+  </style>
+  <style name="style_0x7f140221" parent="@style/style_0x7f140224">
+    <item name="android:windowEnterTransition">@transition/transition_0x7f160008</item>
+    <item name="android:windowTransitionBackgroundFadeDuration">@integer/integer_0x7f0c001b</item>
+    <item name="attr_0x7f0401ed">@drawable/drawable_0x7f0801cf</item>
+  </style>
+  <style name="style_0x7f140223" parent="@style/style_0x7f14021a">
+    <item name="android:windowEnterTransition">@transition/transition_0x7f16000f</item>
+    <item name="android:windowReturnTransition">@transition/transition_0x7f160011</item>
+  </style>
+  <style name="style_0x7f140224" parent="@android:style/Theme.Material.NoActionBar">
+    <item name="android:windowOverscan">true</item>
+    <item name="android:colorPrimary">@color/color_0x7f06009d</item>
+    <item name="android:colorPrimaryDark">@color/color_0x7f06009e</item>
+    <item name="android:colorAccent">@color/color_0x7f0600bc</item>
+    <item name="android:windowEnterTransition">@transition/transition_0x7f160007</item>
+    <item name="android:windowSharedElementEnterTransition">@transition/transition_0x7f16000b</item>
+    <item name="android:windowTransitionBackgroundFadeDuration">350</item>
+    <item name="android:windowReturnTransition">@transition/transition_0x7f16000a</item>
+    <item name="android:windowSharedElementReturnTransition">@transition/transition_0x7f16000c</item>
+    <item name="attr_0x7f04012b">?android:attr/colorPrimary</item>
+    <item name="attr_0x7f04012c">?android:attr/colorPrimaryDark</item>
+    <item name="attr_0x7f0401fc">@style/style_0x7f14021e</item>
+    <item name="attr_0x7f040398">?android:attr/colorAccent</item>
+    <item name="attr_0x7f0403a7">?android:attr/colorAccent</item>
+  </style>
+  <style name="style_0x7f14026b" parent="@style/style_0x7f140095" />
+  <style name="style_0x7f140271" parent="@style/style_0x7f14007c" />
+  <style name="style_0x7f140273" parent="@style/style_0x7f14007d" />
+  <style name="style_0x7f140276" parent="@style/style_0x7f140274">
+    <item name="android:buttonBarPositiveButtonStyle">@style/style_0x7f140343</item>
+    <item name="android:buttonBarNegativeButtonStyle">@style/style_0x7f140343</item>
+  </style>
+  <style name="style_0x7f140277" parent="@style/style_0x7f140276">
+    <item name="android:datePickerStyle">@style/style_0x7f140120</item>
+  </style>
+  <style name="style_0x7f140278" parent="@style/style_0x7f1401f5">
+    <item name="android:textColor">?attr/attr_0x7f0400e0</item>
+  </style>
+  <style name="style_0x7f140279" parent="@style/style_0x7f1401f0">
+    <item name="android:textColor">?attr/attr_0x7f0400e0</item>
+  </style>
+  <style name="style_0x7f14027a" parent="@style/style_0x7f140276">
+    <item name="android:datePickerStyle">@style/style_0x7f140121</item>
+  </style>
+  <style name="style_0x7f140286" parent="">
+    <item name="android:colorAccent">#ffff0000</item>
+  </style>
+  <style name="style_0x7f1402d0" parent="">
+    <item name="android:background">@drawable/drawable_0x7f0801f6</item>
+  </style>
+  <style name="style_0x7f1402d1" parent="">
+    <item name="android:textAppearance">?android:attr/textAppearanceButton</item>
+    <item name="android:textSize">@dimen/dimen_0x7f0702ba</item>
+    <item name="android:textColor">@color/color_0x7f06001d</item>
+  </style>
+  <style name="style_0x7f1402d2" parent="@android:style/Widget">
+    <item name="android:background">?attr/attr_0x7f0400e4</item>
+    <item name="android:stateListAnimator">@animator/animator_0x7f020000</item>
+    <item name="android:touchscreenBlocksFocus">true</item>
+  </style>
+  <style name="style_0x7f1402d4" parent="@android:style/Widget">
+    <item name="android:background">?android:attr/colorBackground</item>
+    <item name="android:elevation">@dimen/dimen_0x7f070073</item>
+    <item name="attr_0x7f04004f">?android:attr/colorBackground</item>
+    <item name="attr_0x7f040060">true</item>
+    <item name="attr_0x7f040062">id_0x7f0b0064</item>
+    <item name="attr_0x7f040064">false</item>
+    <item name="attr_0x7f040175">false</item>
+    <item name="attr_0x7f040406">@null</item>
+    <item name="attr_0x7f040409">@null</item>
+  </style>
+  <style name="style_0x7f1402e0" parent="@android:style/Widget.Material.Button.Borderless">
+    <item name="android:background">@drawable/drawable_0x7f0801a3</item>
+  </style>
+  <style name="style_0x7f14030a" parent="@style/style_0x7f1402dd">
+    <item name="android:elevation">1.5dp</item>
+    <item name="android:stateListAnimator">@null</item>
+  </style>
+  <style name="style_0x7f140328" parent="@android:style/Widget.Material" />
+  <style name="style_0x7f14033b" parent="@style/style_0x7f1402d4">
+    <item name="android:layout_gravity">center_horizontal</item>
+    <item name="android:background">@null</item>
+    <item name="android:maxWidth">@dimen/dimen_0x7f0701ce</item>
+    <item name="android:elevation">@dimen/dimen_0x7f070072</item>
+    <item name="attr_0x7f04004f">?attr/attr_0x7f0400eb</item>
+    <item name="attr_0x7f040175">true</item>
+    <item name="attr_0x7f040406">?attr/attr_0x7f040407</item>
+    <item name="attr_0x7f040409">@style/style_0x7f140177</item>
+  </style>
+  <style name="style_0x7f14033c" parent="@style/style_0x7f14033b">
+    <item name="android:elevation">@dimen/dimen_0x7f070073</item>
+  </style>
+  <style name="style_0x7f14033d" parent="@style/style_0x7f140292">
+    <item name="android:textAppearance">?attr/attr_0x7f04047d</item>
+    <item name="android:textColor">@color/color_0x7f0600f6</item>
+    <item name="android:background">@empty</item>
+    <item name="android:paddingLeft">@dimen/dimen_0x7f070216</item>
+    <item name="android:paddingTop">@dimen/dimen_0x7f070218</item>
+    <item name="android:paddingRight">@dimen/dimen_0x7f070217</item>
+    <item name="android:paddingBottom">@dimen/dimen_0x7f070215</item>
+    <item name="android:maxWidth">@dimen/dimen_0x7f070214</item>
+    <item name="android:insetLeft">0.0dp</item>
+    <item name="android:insetRight">0.0dp</item>
+    <item name="android:insetTop">@dimen/dimen_0x7f070212</item>
+    <item name="android:insetBottom">@dimen/dimen_0x7f070212</item>
+    <item name="android:stateListAnimator">@animator/animator_0x7f02001c</item>
+    <item name="attr_0x7f04004f">@color/color_0x7f0600f0</item>
+    <item name="attr_0x7f04010e">@null</item>
+    <item name="attr_0x7f04016a">@dimen/dimen_0x7f07020d</item>
+    <item name="attr_0x7f040175">true</item>
+    <item name="attr_0x7f040176">true</item>
+    <item name="attr_0x7f04021c">@dimen/dimen_0x7f070211</item>
+    <item name="attr_0x7f040220">@color/color_0x7f0600f6</item>
+    <item name="attr_0x7f0403de">@color/color_0x7f0600f1</item>
+    <item name="attr_0x7f040406">?attr/attr_0x7f04040a</item>
+  </style>
+  <style name="style_0x7f140348" parent="@style/style_0x7f14033d">
+    <item name="android:stateListAnimator">@animator/animator_0x7f02001d</item>
+    <item name="attr_0x7f04016a">0.0dp</item>
+  </style>
+  <style name="style_0x7f14034a" parent="@style/style_0x7f1400ef">
+    <item name="android:stateListAnimator">@animator/animator_0x7f02001e</item>
+    <item name="attr_0x7f040092">?attr/attr_0x7f0400eb</item>
+    <item name="attr_0x7f040093">@null</item>
+    <item name="attr_0x7f040094">@dimen/dimen_0x7f07024f</item>
+    <item name="attr_0x7f040096">@color/color_0x7f0600fa</item>
+    <item name="attr_0x7f0400a2">@drawable/drawable_0x7f08017f</item>
+    <item name="attr_0x7f0400a4">@dimen/dimen_0x7f07024b</item>
+    <item name="attr_0x7f0400a5">@dimen/dimen_0x7f07024c</item>
+    <item name="attr_0x7f0400a6">?attr/attr_0x7f0400e4</item>
+    <item name="attr_0x7f040175">true</item>
+    <item name="attr_0x7f0403de">@color/color_0x7f0600fb</item>
+    <item name="attr_0x7f040406">?attr/attr_0x7f040408</item>
+  </style>
+  <style name="style_0x7f140359" parent="@style/style_0x7f14033d">
+    <item name="android:textColor">@color/color_0x7f060105</item>
+    <item name="android:paddingLeft">@dimen/dimen_0x7f070262</item>
+    <item name="android:paddingTop">@dimen/dimen_0x7f070264</item>
+    <item name="android:paddingRight">@dimen/dimen_0x7f07025c</item>
+    <item name="android:paddingBottom">@dimen/dimen_0x7f070257</item>
+    <item name="android:minWidth">@dimen/dimen_0x7f070261</item>
+    <item name="android:minHeight">@dimen/dimen_0x7f070260</item>
+    <item name="android:maxLines">1</item>
+    <item name="android:insetTop">0.0dp</item>
+    <item name="android:insetBottom">0.0dp</item>
+    <item name="android:paddingStart">@dimen/dimen_0x7f070262</item>
+    <item name="android:paddingEnd">@dimen/dimen_0x7f07025c</item>
+    <item name="android:stateListAnimator">@animator/animator_0x7f020024</item>
+    <item name="attr_0x7f04004f">@color/color_0x7f060104</item>
+    <item name="attr_0x7f0400d2">@dimen/dimen_0x7f070079</item>
+    <item name="attr_0x7f04016a">@dimen/dimen_0x7f07025b</item>
+    <item name="attr_0x7f04021c">@dimen/dimen_0x7f07025f</item>
+    <item name="attr_0x7f04021d">@dimen/dimen_0x7f07025e</item>
+    <item name="attr_0x7f040220">@color/color_0x7f060105</item>
+    <item name="attr_0x7f0403de">@color/color_0x7f060106</item>
+    <item name="attr_0x7f040409">@style/style_0x7f140179</item>
+  </style>
+  <style name="style_0x7f14037b" parent="@style/style_0x7f1400e6">
+    <item name="android:popupBackground">?attr/attr_0x7f0403ac</item>
+    <item name="android:popupElevation">8.0dp</item>
+  </style>
+  <style name="style_0x7f14037e" parent="@style/style_0x7f1400e9">
+    <item name="android:popupBackground">?attr/attr_0x7f0403ac</item>
+    <item name="android:popupElevation">8.0dp</item>
+  </style>
+  <style name="style_0x7f140381" parent="@style/style_0x7f1400ea">
+    <item name="android:background">?attr/attr_0x7f040106</item>
+  </style>
+  <style name="style_0x7f14039d" parent="@style/style_0x7f14039c">
+    <item name="android:theme">@style/style_0x7f140284</item>
+    <item name="android:background">?attr/attr_0x7f0400e4</item>
+    <item name="android:elevation">@dimen/dimen_0x7f070065</item>
+    <item name="attr_0x7f040449">@color/color_0x7f0600e0</item>
+    <item name="attr_0x7f0404bc">?attr/attr_0x7f0400e0</item>
+  </style>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <dimen name="dimen_0x7f070000">24.0dp</dimen>
+  <dimen name="dimen_0x7f070001">80.0dp</dimen>
+  <dimen name="dimen_0x7f070002">64.0dp</dimen>
+  <dimen name="dimen_0x7f070003">8.0dp</dimen>
+  <dimen name="dimen_0x7f070004">8.0dp</dimen>
+  <dimen name="dimen_0x7f070017">580.0dp</dimen>
+  <dimen name="dimen_0x7f07004b">16.0dp</dimen>
+  <dimen name="dimen_0x7f07004d">20.0dp</dimen>
+  <dimen name="dimen_0x7f070054">80.0dp</dimen>
+  <dimen name="dimen_0x7f070055">80.0dp</dimen>
+  <dimen name="dimen_0x7f070081">320.0dp</dimen>
+  <dimen name="dimen_0x7f070084">0.0dp</dimen>
+  <dimen name="dimen_0x7f070086">2.0dp</dimen>
+  <dimen name="dimen_0x7f070088">24.0dp</dimen>
+  <dimen name="dimen_0x7f070089">576.0dp</dimen>
+  <dimen name="dimen_0x7f07008a">320.0dp</dimen>
+  <dimen name="dimen_0x7f07008d">@dimen/dimen_0x7f07008c</dimen>
+  <dimen name="dimen_0x7f070090">160.0dp</dimen>
+  <dimen name="dimen_0x7f0701f2">212.0dp</dimen>
+  <dimen name="dimen_0x7f0701f3">150.0dp</dimen>
+  <dimen name="dimen_0x7f070208">64.0dp</dimen>
+  <dimen name="dimen_0x7f0702b2">64.0dp</dimen>
+  <dimen name="dimen_0x7f0702ed">160.0dp</dimen>
+  <dimen name="dimen_0x7f0702ef">160.0dp</dimen>
+  <dimen name="dimen_0x7f0702f1">196.0dp</dimen>
+  <dimen name="dimen_0x7f0702f2">150.0dp</dimen>
+</resources>
