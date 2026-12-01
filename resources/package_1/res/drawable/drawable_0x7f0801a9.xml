@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<selector android:constantSize="true" xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:state_focused="true">
+    <shape android:shape="oval">
+      <solid android:color="@color/color_0x7f06009b" />
+      <size android:height="@dimen/dimen_0x7f0700fc"
+            android:width="@dimen/dimen_0x7f0700fc" />
+    </shape>
+  </item>
+</selector>
