@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <style name="style_0x7f1400bd" parent="@style/style_0x7f1400be">
+    <item name="attr_0x7f040054">18.66dp</item>
+    <item name="attr_0x7f040159">24.0dp</item>
+    <item name="attr_0x7f0401c9">3.33dp</item>
+  </style>
+</resources>

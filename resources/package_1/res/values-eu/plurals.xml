@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <plurals name="plurals_0x7f110000">
+    <item quantity="one">Aurreratu %d segundo</item>
+    <item quantity="other">Aurreratu %d segundo</item>
+  </plurals>
+  <plurals name="plurals_0x7f110001">
+    <item quantity="one">Atzeratu %d segundo</item>
+    <item quantity="other">Atzeratu %d segundo</item>
+  </plurals>
+  <plurals name="plurals_0x7f110002">
+    <item quantity="one">%d jakinarazpen berri</item>
+    <item quantity="other">%d jakinarazpen berri</item>
+  </plurals>
+</resources>
