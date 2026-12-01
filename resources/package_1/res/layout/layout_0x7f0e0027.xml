@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/activity_subscriptions_0"
+                      android:layout_width="fill_parent"
+                      android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <androidx.fragment.app.FragmentContainerView android:name="com.ngc.fasttv.fragment.subscriptions.SubscriptionExpiredFragment"
+                        android:id="@id/id_0x7f0b0172"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent" />
+  <include android:id="@id/id_0x7f0b0210"
+           layout="@layout/layout_0x7f0e00c9" />
+</androidx.constraintlayout.widget.ConstraintLayout>

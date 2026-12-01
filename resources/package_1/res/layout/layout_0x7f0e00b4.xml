@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+  <androidx.leanback.widget.SpeechOrbView android:id="@id/id_0x7f0b01fe"
+                        android:focusable="true"
+                        android:focusableInTouchMode="true"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="@dimen/dimen_0x7f0701bf">
+    <requestFocus />
+  </androidx.leanback.widget.SpeechOrbView>
+  <RelativeLayout android:id="@id/id_0x7f0b01fd"
+                  android:background="@drawable/drawable_0x7f0801c8"
+                  android:layout_width="@dimen/dimen_0x7f0701bc"
+                  android:layout_height="@dimen/dimen_0x7f0701b9"
+                  android:layout_marginTop="@dimen/dimen_0x7f0701b8"
+                  android:layout_marginBottom="@dimen/dimen_0x7f0701b7"
+                  android:layout_centerVertical="true"
+                  android:layout_marginStart="@dimen/dimen_0x7f0701bb"
+                  android:layout_toEndOf="@id/id_0x7f0b01fe">
+    <ImageView android:layout_gravity="center|start"
+               android:id="@id/id_0x7f0b01fc"
+               android:visibility="gone"
+               android:layout_width="@dimen/dimen_0x7f0701b6"
+               android:layout_height="@dimen/dimen_0x7f0701b4"
+               android:src="@null"
+               android:layout_centerVertical="true"
+               android:layout_marginStart="@dimen/dimen_0x7f0701b5"
+               style="?attr/attr_0x7f04007e" />
+    <androidx.leanback.widget.SearchEditText android:textSize="@dimen/dimen_0x7f0701c1"
+                          android:textColor="@color/color_0x7f0600c5"
+                          android:textColorHint="@color/color_0x7f0600c3"
+                          android:layout_gravity="center|start"
+                          android:id="@id/id_0x7f0b0200"
+                          android:background="@null"
+                          android:focusable="true"
+                          android:focusableInTouchMode="true"
+                          android:layout_width="fill_parent"
+                          android:layout_height="wrap_content"
+                          android:hint="@string/string_0x7f130105"
+                          android:cursorVisible="true"
+                          android:singleLine="true"
+                          android:editable="true"
+                          android:layout_centerVertical="true"
+                          android:inputType="textAutoComplete"
+                          android:imeOptions="actionSearch|actionNone|flagNoExtractUi"
+                          android:textCursorDrawable="@null"
+                          android:fontFamily="sans-serif"
+                          android:textAlignment="viewStart"
+                          android:layout_marginStart="@dimen/dimen_0x7f0701b1"
+                          android:layout_toEndOf="@id/id_0x7f0b01fc" />
+  </RelativeLayout>
+</merge>

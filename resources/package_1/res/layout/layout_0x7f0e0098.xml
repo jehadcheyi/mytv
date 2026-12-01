@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<androidx.leanback.app.GuidedStepRootLayout android:gravity="bottom"
+                      android:orientation="vertical"
+                      android:id="@id/id_0x7f0b019b"
+                      android:layout_width="fill_parent"
+                      android:layout_height="fill_parent"
+                      android:weightSum="2.0" xmlns:android="http://schemas.android.com/apk/res/android">
+  <FrameLayout android:id="@id/id_0x7f0b019a"
+               android:layout_width="fill_parent"
+               android:layout_height="0.0dp"
+               android:layout_weight="?attr/attr_0x7f0401f6">
+    <LinearLayout android:orientation="horizontal"
+                  android:id="@id/id_0x7f0b00ce"
+                  android:layout_width="fill_parent"
+                  android:layout_height="fill_parent"
+                  android:baselineAligned="false">
+      <androidx.leanback.widget.NonOverlappingFrameLayout android:id="@id/id_0x7f0b00cd"
+                            android:layout_width="0.0dp"
+                            android:layout_height="fill_parent"
+                            android:layout_weight="1.0" />
+      <androidx.leanback.widget.NonOverlappingFrameLayout android:orientation="horizontal"
+                            android:id="@id/id_0x7f0b0043"
+                            android:clipChildren="false"
+                            android:clipToPadding="false"
+                            android:layout_width="0.0dp"
+                            android:layout_height="fill_parent"
+                            android:layout_weight="?attr/attr_0x7f0401d5"
+                            android:paddingStart="@dimen/dimen_0x7f07014a">
+        <androidx.leanback.widget.NonOverlappingView android:orientation="horizontal"
+                              android:id="@id/id_0x7f0b0042"
+                              android:background="?attr/attr_0x7f0401e7"
+                              android:layout_width="fill_parent"
+                              android:layout_height="fill_parent" />
+        <androidx.leanback.widget.NonOverlappingLinearLayout android:orientation="horizontal"
+                              android:id="@id/id_0x7f0b0041"
+                              android:focusable="true"
+                              android:descendantFocusability="afterDescendants"
+                              android:layout_width="fill_parent"
+                              android:layout_height="fill_parent" />
+      </androidx.leanback.widget.NonOverlappingFrameLayout>
+    </LinearLayout>
+  </FrameLayout>
+</androidx.leanback.app.GuidedStepRootLayout>

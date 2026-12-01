@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<androidx.leanback.widget.GuidedActionItemContainer style="?attr/attr_0x7f0401dc" xmlns:android="http://schemas.android.com/apk/res/android">
+  <androidx.leanback.widget.CheckableImageView android:id="@id/id_0x7f0b018b"
+                        style="?attr/attr_0x7f0401da" />
+  <ImageView android:id="@id/id_0x7f0b018f"
+             style="?attr/attr_0x7f0401df" />
+  <androidx.leanback.widget.NonOverlappingLinearLayout android:id="@id/id_0x7f0b018d"
+                        style="?attr/attr_0x7f0401dd">
+    <androidx.leanback.widget.GuidedActionEditText android:id="@id/id_0x7f0b0190"
+                          style="?attr/attr_0x7f0401e0" />
+    <androidx.leanback.widget.GuidedActionEditText android:id="@id/id_0x7f0b018e"
+                          style="?attr/attr_0x7f0401de" />
+  </androidx.leanback.widget.NonOverlappingLinearLayout>
+  <ImageView android:id="@id/id_0x7f0b018c"
+             style="?attr/attr_0x7f0401db" />
+</androidx.leanback.widget.GuidedActionItemContainer>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<TextView android:gravity="center"
+          android:id="@id/id_0x7f0b020f"
+          android:focusable="true"
+          android:layout_width="wrap_content"
+          android:layout_height="@dimen/dimen_0x7f0702c9"
+          android:layout_centerHorizontal="true" xmlns:android="http://schemas.android.com/apk/res/android" />

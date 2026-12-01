@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+  <View android:id="@id/id_0x7f0b02ea"
+        android:background="@drawable/drawable_0x7f0801ce"
+        android:layout_width="@dimen/dimen_0x7f0701ca"
+        android:layout_height="@dimen/dimen_0x7f0701ca" />
+  <ImageView android:layout_gravity="center"
+             android:id="@id/id_0x7f0b01a8"
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:src="@drawable/drawable_0x7f0801b2"
+             android:contentDescription="@string/string_0x7f130178" />
+</merge>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:id="@id/id_0x7f0b02cf"
+              android:tag="layout/fragment_tv_channel_list_0"
+              android:background="@android:color/transparent"
+              android:layout_width="fill_parent"
+              android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <androidx.recyclerview.widget.RecyclerView android:id="@id/id_0x7f0b02d6"
+                        android:background="@color/color_0x7f06006c"
+                        android:layout_width="550.0dp"
+                        android:layout_height="fill_parent" />
+  <include android:id="@id/id_0x7f0b0210"
+           layout="@layout/layout_0x7f0e00c9" />
+</LinearLayout>

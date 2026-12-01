@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<FrameLayout android:layout_width="fill_parent"
+             android:layout_height="fill_parent"
+             android:layoutDirection="ltr" xmlns:android="http://schemas.android.com/apk/res/android">
+  <androidx.appcompat.widget.AppCompatTextView android:textAppearance="@style/style_0x7f1401a7"
+                        android:layout_gravity="center|start|top"
+                        android:id="@id/id_0x7f0b037c"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16.0dp" />
+  <LinearLayout android:layout_gravity="bottom"
+                android:background="@color/color_0x7f06013e"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <TextView android:textSize="14.0sp"
+              android:textStyle="bold"
+              android:textColor="#ffbebebe"
+              android:layout_gravity="center"
+              android:id="@id/id_0x7f0b0144"
+              android:paddingLeft="4.0dp"
+              android:paddingRight="4.0dp"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:includeFontPadding="false" />
+    <View android:id="@id/id_0x7f0b0147"
+          android:focusable="false"
+          android:focusableInTouchMode="false"
+          android:clickable="false"
+          android:longClickable="false"
+          android:layout_width="0.0dp"
+          android:layout_height="16.0dp"
+          android:layout_weight="1.0" />
+    <TextView android:textSize="14.0sp"
+              android:textStyle="bold"
+              android:textColor="#ffbebebe"
+              android:layout_gravity="center"
+              android:id="@id/id_0x7f0b0131"
+              android:paddingLeft="4.0dp"
+              android:paddingRight="4.0dp"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:includeFontPadding="false" />
+  </LinearLayout>
+</FrameLayout>

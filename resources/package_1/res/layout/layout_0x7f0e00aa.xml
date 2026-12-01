@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<androidx.leanback.widget.PlaybackControlsRowView android:orientation="vertical"
+                      android:clipChildren="false"
+                      android:clipToPadding="false"
+                      android:layout_width="fill_parent"
+                      android:layout_height="wrap_content"
+                      android:paddingStart="?attr/attr_0x7f0403a6"
+                      android:paddingEnd="?attr/attr_0x7f0403a5" xmlns:android="http://schemas.android.com/apk/res/android">
+  <LinearLayout android:orientation="horizontal"
+                android:id="@id/id_0x7f0b00d4"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dimen_0x7f07016d">
+    <ImageView android:id="@id/id_0x7f0b01b0"
+               android:layout_width="wrap_content"
+               android:layout_height="@dimen/dimen_0x7f070169"
+               android:scaleType="fitStart"
+               android:adjustViewBounds="true" />
+    <LinearLayout android:layout_gravity="bottom"
+                  android:orientation="vertical"
+                  android:id="@id/id_0x7f0b00d5"
+                  android:clipChildren="false"
+                  android:clipToPadding="false"
+                  android:layout_width="fill_parent"
+                  android:layout_height="wrap_content">
+      <FrameLayout android:gravity="top"
+                   android:id="@id/id_0x7f0b00ed"
+                   android:paddingTop="@dimen/dimen_0x7f070176"
+                   android:clipChildren="false"
+                   android:clipToPadding="false"
+                   android:layout_width="wrap_content"
+                   android:layout_height="wrap_content"
+                   android:layout_marginStart="@dimen/dimen_0x7f070175"
+                   android:layout_marginEnd="@dimen/dimen_0x7f070174" />
+      <Space android:id="@id/id_0x7f0b030f"
+             android:layout_width="fill_parent"
+             android:layout_height="16.0dp" />
+      <FrameLayout android:id="@id/id_0x7f0b00d7"
+                   android:layout_width="fill_parent"
+                   android:layout_height="wrap_content"
+                   android:minHeight="@dimen/dimen_0x7f0700fd"
+                   android:layout_marginStart="@dimen/dimen_0x7f070175"
+                   android:layout_marginEnd="@dimen/dimen_0x7f070174" />
+    </LinearLayout>
+  </LinearLayout>
+  <FrameLayout android:layout_gravity="center_horizontal"
+               android:id="@id/id_0x7f0b02f0"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content" />
+  <Space android:id="@id/id_0x7f0b007a"
+         android:layout_width="fill_parent"
+         android:layout_height="@dimen/dimen_0x7f07016d" />
+</androidx.leanback.widget.PlaybackControlsRowView>

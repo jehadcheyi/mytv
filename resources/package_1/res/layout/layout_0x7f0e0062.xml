@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:tag="layout/fragment_info_0"
+              android:background="@drawable/drawable_0x7f080139"
+              android:layout_width="0.0dp"
+              android:layout_height="0.0dp"
+              android:minWidth="@dimen/dimen_0x7f070094"
+              android:minHeight="602.0dp" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <com.google.android.material.tabs.TabLayout android:theme="@style/style_0x7f140181"
+                        android:layout_gravity="center"
+                        android:id="@id/id_0x7f0b0332"
+                        android:background="@drawable/drawable_0x7f080213"
+                        android:focusable="false"
+                        android:layout_width="wrap_content"
+                        android:layout_height="36.0dp"
+                        android:layout_marginTop="16.0dp"
+                        android:layout_marginBottom="16.0dp"
+                        app:attr_0x7f04045b="@drawable/drawable_0x7f080229"
+                        app:attr_0x7f04045d="id_0x7f0b0098"
+                        app:attr_0x7f040466="0.0dp"
+                        app:attr_0x7f040473="@style/style_0x7f140128"
+                        app:attr_0x7f040474="@color/color_0x7f060153" />
+  <androidx.viewpager.widget.ViewPager android:id="@id/id_0x7f0b03ab"
+                        android:saveEnabled="false"
+                        android:layout_width="fill_parent"
+                        android:layout_height="534.0dp"
+                        app:attr_0x7f04029e="id_0x7f0b0291"
+                        app:attr_0x7f0402a4="id_0x7f0b0291"
+                        app:attr_0x7f0402b7="id_0x7f0b0291"
+                        app:attr_0x7f0402ba="@id/id_0x7f0b0332" />
+  <View android:id="@id/id_0x7f0b0210"
+        android:layout_width="0.0dp"
+        android:layout_height="0.0dp" />
+</LinearLayout>

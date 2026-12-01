@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<androidx.drawerlayout.widget.DrawerLayout android:id="@id/id_0x7f0b0110"
+                      android:tag="layout/fragment_nav_0"
+                      android:fitsSystemWindows="true"
+                      android:layout_width="fill_parent"
+                      android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <com.google.android.material.navigation.NavigationView android:layout_gravity="start"
+                        android:id="@id/id_0x7f0b0273"
+                        android:background="@android:color/transparent"
+                        android:fitsSystemWindows="true"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent"
+                        android:layout_marginStart="80.0dp"
+                        app:attr_0x7f040250="@style/style_0x7f14018e"
+                        app:attr_0x7f040253="@color/color_0x7f060153"
+                        app:attr_0x7f040313="@menu/menu_0x7f0f0000" />
+  <include android:id="@id/id_0x7f0b0210"
+           layout="@layout/layout_0x7f0e00c9" />
+</androidx.drawerlayout.widget.DrawerLayout>

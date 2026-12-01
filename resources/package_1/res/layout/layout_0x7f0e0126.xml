@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<FrameLayout android:orientation="vertical"
+             android:tag="layout/right_layout_0"
+             android:layout_width="fill_parent"
+             android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <com.ngc.fasttv.test.MyVerticalGridView android:layout_gravity="top"
+                        android:id="@id/id_0x7f0b03a3"
+                        android:paddingTop="8.0dp"
+                        android:paddingBottom="200.0dp"
+                        android:nextFocusRight="@id/id_0x7f0b03a3"
+                        android:nextFocusUp="@id/id_0x7f0b0332"
+                        android:nextFocusDown="@id/id_0x7f0b03a3"
+                        android:clipToPadding="false"
+                        android:descendantFocusability="beforeDescendants"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="8.0dp"
+                        android:paddingEnd="8.0dp"
+                        app:attr_0x7f040296="@string/string_0x7f130026" />
+  <TextView android:textAppearance="@style/style_0x7f140192"
+            android:layout_gravity="center"
+            android:id="@id/id_0x7f0b01ca"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="16.0dp"
+            android:fontFamily="@font/font_0x7f09000b" />
+</FrameLayout>

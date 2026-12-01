@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<FrameLayout android:id="@id/id_0x7f0b007d"
+             android:layout_width="fill_parent"
+             android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <androidx.leanback.widget.BrowseFrameLayout android:id="@id/id_0x7f0b007e"
+                        android:focusable="true"
+                        android:focusableInTouchMode="true"
+                        android:descendantFocusability="afterDescendants"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent">
+    <androidx.leanback.widget.BrowseRowsFrameLayout android:id="@id/id_0x7f0b007c"
+                          android:layout_width="fill_parent"
+                          android:layout_height="fill_parent">
+      <androidx.leanback.widget.ScaleFrameLayout android:id="@id/id_0x7f0b02dc"
+                            android:layout_width="fill_parent"
+                            android:layout_height="fill_parent" />
+    </androidx.leanback.widget.BrowseRowsFrameLayout>
+    <FrameLayout android:id="@id/id_0x7f0b0082"
+                 android:clipToPadding="false"
+                 android:layout_width="wrap_content"
+                 android:layout_height="fill_parent"
+                 android:paddingEnd="50.0dp" />
+  </androidx.leanback.widget.BrowseFrameLayout>
+</FrameLayout>

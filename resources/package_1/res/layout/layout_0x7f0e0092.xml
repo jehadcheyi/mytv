@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<FrameLayout android:layout_width="fill_parent"
+             android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <androidx.leanback.widget.GuidanceStylingRelativeLayout android:id="@id/id_0x7f0b0184"
+                        style="?attr/attr_0x7f0401cd">
+    <ImageView android:id="@id/id_0x7f0b0186"
+               style="?attr/attr_0x7f0401d0" />
+    <TextView android:id="@id/id_0x7f0b0183"
+              style="?attr/attr_0x7f0401cc" />
+    <TextView android:id="@id/id_0x7f0b0187"
+              style="?attr/attr_0x7f0401d1" />
+    <TextView android:id="@id/id_0x7f0b0185"
+              style="?attr/attr_0x7f0401ce" />
+  </androidx.leanback.widget.GuidanceStylingRelativeLayout>
+</FrameLayout>

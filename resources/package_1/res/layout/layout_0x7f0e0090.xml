@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<FrameLayout android:id="@id/id_0x7f0b00fd"
+             android:paddingBottom="@dimen/dimen_0x7f07011d"
+             android:focusable="true"
+             android:focusableInTouchMode="true"
+             android:clipToPadding="false"
+             android:descendantFocusability="afterDescendants"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:lb="http://schemas.android.com/apk/res-auto">
+  <FrameLayout android:id="@id/id_0x7f0b00f6"
+               android:background="?attr/attr_0x7f04012b"
+               android:clipToPadding="false"
+               android:layout_width="fill_parent"
+               android:layout_height="@dimen/dimen_0x7f070126"
+               android:layout_marginTop="@dimen/dimen_0x7f070125">
+    <LinearLayout android:orientation="vertical"
+                  android:layout_width="fill_parent"
+                  android:layout_height="fill_parent">
+      <LinearLayout android:orientation="vertical"
+                    android:id="@id/id_0x7f0b00f9"
+                    android:background="?attr/attr_0x7f04012c"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+        <androidx.leanback.widget.HorizontalGridView android:gravity="center"
+                              android:id="@id/id_0x7f0b00f8"
+                              android:focusable="true"
+                              android:focusableInTouchMode="true"
+                              android:clipToPadding="false"
+                              android:layout_width="fill_parent"
+                              android:layout_height="@dimen/dimen_0x7f070122"
+                              android:horizontalSpacing="@dimen/dimen_0x7f07010f"
+                              android:paddingStart="@dimen/dimen_0x7f070128"
+                              android:paddingEnd="@dimen/dimen_0x7f070127"
+                              lb:attr_0x7f0403e4="@dimen/dimen_0x7f070122" />
+      </LinearLayout>
+      <androidx.leanback.widget.NonOverlappingFrameLayout android:gravity="top"
+                            android:id="@id/id_0x7f0b00fa"
+                            android:paddingTop="@dimen/dimen_0x7f070129"
+                            android:focusable="true"
+                            android:focusableInTouchMode="true"
+                            android:clipChildren="false"
+                            android:clipToPadding="false"
+                            android:descendantFocusability="afterDescendants"
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:paddingStart="@dimen/dimen_0x7f070128"
+                            android:paddingEnd="@dimen/dimen_0x7f070127" />
+    </LinearLayout>
+  </FrameLayout>
+</FrameLayout>
