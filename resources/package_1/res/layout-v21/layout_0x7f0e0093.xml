@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<RelativeLayout android:id="@id/id_0x7f0b0195"
+                android:layout_width="0.0dp"
+                android:layout_height="fill_parent"
+                android:layout_weight="1.0"
+                android:transitionName="guidedactions_root"
+                android:transitionGroup="false" xmlns:android="http://schemas.android.com/apk/res/android">
+  <androidx.leanback.widget.NonOverlappingView android:id="@id/id_0x7f0b0193"
+                        android:background="?attr/attr_0x7f0401e8"
+                        android:visibility="gone"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent"
+                        android:transitionName="guidedactions_list_background" />
+  <androidx.leanback.widget.GuidedActionsRelativeLayout android:id="@id/id_0x7f0b0189"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent"
+                        android:transitionName="guidedactions_content"
+                        android:transitionGroup="false">
+    <androidx.leanback.widget.VerticalGridView android:id="@id/id_0x7f0b0191"
+                          android:transitionGroup="true"
+                          style="?attr/attr_0x7f0401ec" />
+    <androidx.leanback.widget.NonOverlappingView android:id="@id/id_0x7f0b0198"
+                          android:background="?attr/attr_0x7f0401e8"
+                          android:visibility="gone"
+                          android:layout_width="fill_parent"
+                          android:layout_height="fill_parent"
+                          android:layout_alignLeft="@id/id_0x7f0b0197"
+                          android:layout_alignTop="@id/id_0x7f0b0197"
+                          android:layout_alignRight="@id/id_0x7f0b0197"
+                          android:layout_alignBottom="@id/id_0x7f0b0197"
+                          android:transitionName="guidedactions_sub_list_background" />
+    <androidx.leanback.widget.VerticalGridView android:id="@id/id_0x7f0b0197"
+                          android:visibility="invisible"
+                          android:layout_width="fill_parent"
+                          android:layout_height="0.0dp"
+                          android:layout_marginTop="-1.0dp"
+                          android:transitionGroup="true"
+                          style="?attr/attr_0x7f0401fe" />
+  </androidx.leanback.widget.GuidedActionsRelativeLayout>
+</RelativeLayout>

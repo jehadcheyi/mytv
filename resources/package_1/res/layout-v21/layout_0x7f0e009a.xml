@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<RelativeLayout android:id="@id/id_0x7f0b0083"
+                android:layout_width="@dimen/dimen_0x7f0700e8"
+                android:layout_height="fill_parent"
+                android:paddingEnd="@dimen/dimen_0x7f0700e3"
+                android:transitionGroup="true"
+                android:elevation="@dimen/dimen_0x7f0700e9" xmlns:android="http://schemas.android.com/apk/res/android">
+  <androidx.leanback.widget.VerticalGridView android:id="@id/id_0x7f0b0081"
+                        android:layout_width="@dimen/dimen_0x7f0700e8"
+                        android:layout_height="fill_parent"
+                        style="?attr/attr_0x7f040203" />
+  <View android:id="@id/id_0x7f0b015b"
+        android:background="@drawable/drawable_0x7f0801ab"
+        android:layout_width="@dimen/dimen_0x7f0700e1"
+        android:layout_height="fill_parent"
+        android:layout_alignParentEnd="true" />
+</RelativeLayout>

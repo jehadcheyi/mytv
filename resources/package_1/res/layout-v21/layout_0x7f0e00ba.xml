@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+  <ImageView android:layout_gravity="center|end"
+             android:id="@id/id_0x7f0b0378"
+             android:visibility="gone"
+             android:layout_width="wrap_content"
+             android:layout_height="@dimen/dimen_0x7f0700f9"
+             android:src="@null"
+             android:adjustViewBounds="true"
+             android:maxWidth="@dimen/dimen_0x7f0700fa"
+             style="?attr/attr_0x7f04007e" />
+  <TextView android:layout_gravity="center|end"
+            android:id="@id/id_0x7f0b037b"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dimen_0x7f0700f8"
+            style="?attr/attr_0x7f04007f" />
+  <androidx.leanback.widget.SearchOrbView android:layout_gravity="center|start"
+                        android:id="@id/id_0x7f0b0379"
+                        android:visibility="invisible"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:transitionGroup="true" />
+</merge>

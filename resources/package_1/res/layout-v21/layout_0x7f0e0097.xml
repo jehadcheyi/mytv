@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<androidx.leanback.widget.NonOverlappingView android:id="@id/id_0x7f0b0199"
+                      android:background="?attr/attr_0x7f0401f3"
+                      android:layout_width="fill_parent"
+                      android:layout_height="fill_parent"
+                      android:transitionName="guidedstep_background" xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<merge android:id="@id/id_0x7f0b022c"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <androidx.constraintlayout.widget.Guideline android:orientation="horizontal"
+                        android:id="@id/id_0x7f0b019c"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:attr_0x7f0402a6="16.0dp" />
+  <include android:id="@id/id_0x7f0b021f"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:layout_marginTop="4.0dp"
+           app:attr_0x7f04029f="@id/id_0x7f0b0224"
+           app:attr_0x7f0402b1="id_0x7f0b0291"
+           app:attr_0x7f0402bb="@id/id_0x7f0b019c"
+           app:attr_0x7f0402bd="id_0x7f0b028d"
+           layout="@layout/layout_0x7f0e00cb" />
+  <include android:id="@id/id_0x7f0b0224"
+           android:layout_width="0.0dp"
+           android:layout_height="wrap_content"
+           android:layout_marginTop="12.0dp"
+           app:attr_0x7f04029e="id_0x7f0b0291"
+           app:attr_0x7f0402b1="@id/id_0x7f0b021f"
+           app:attr_0x7f0402b5="@id/id_0x7f0b021f"
+           app:attr_0x7f0402ba="@id/id_0x7f0b021f"
+           app:attr_0x7f0402bd="id_0x7f0b028d"
+           layout="@layout/layout_0x7f0e00ce" />
+  <com.google.android.material.timepicker.ClockFaceView android:id="@id/id_0x7f0b0220"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/dimen_0x7f07005c"
+                        app:attr_0x7f0402b6="@id/id_0x7f0b021f"
+                        app:attr_0x7f0402bb="id_0x7f0b0291" />
+</merge>
