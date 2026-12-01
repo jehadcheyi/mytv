@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<set android:shareInterpolator="false"
+     android:fillAfter="true" xmlns:android="http://schemas.android.com/apk/res/android">
+  <translate android:interpolator="@android:anim/accelerate_decelerate_interpolator"
+             android:duration="700"
+             android:startOffset="2000"
+             android:fromXDelta="0.0"
+             android:toXDelta="0.0"
+             android:fromYDelta="0.0"
+             android:toYDelta="-200.0" />
+  <translate android:interpolator="@android:anim/accelerate_decelerate_interpolator"
+             android:duration="1000"
+             android:fillAfter="true"
+             android:startOffset="10500"
+             android:fromXDelta="0.0"
+             android:toXDelta="0.0"
+             android:fromYDelta="0.0"
+             android:toYDelta="200.0" />
+</set>
