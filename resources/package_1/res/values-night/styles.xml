@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <style name="style_0x7f140200" parent="@style/style_0x7f1401fe" />
+  <style name="style_0x7f140201" parent="@style/style_0x7f1401fe" />
+  <style name="style_0x7f140202" parent="@style/style_0x7f140207" />
+  <style name="style_0x7f140203" parent="@style/style_0x7f140208" />
+  <style name="style_0x7f140204" parent="@style/style_0x7f140209" />
+  <style name="style_0x7f140205" parent="@style/style_0x7f14020a" />
+  <style name="style_0x7f140206" parent="@style/style_0x7f140213" />
+  <style name="style_0x7f140229" parent="@style/style_0x7f140225" />
+  <style name="style_0x7f14022a" parent="@style/style_0x7f140226" />
+  <style name="style_0x7f14022b" parent="@style/style_0x7f140227" />
+  <style name="style_0x7f14022c" parent="@style/style_0x7f140225" />
+  <style name="style_0x7f14022d" parent="@style/style_0x7f140227" />
+  <style name="style_0x7f14022e" parent="@style/style_0x7f140239" />
+  <style name="style_0x7f14022f" parent="@style/style_0x7f14023a" />
+  <style name="style_0x7f140230" parent="@style/style_0x7f14023b" />
+  <style name="style_0x7f140231" parent="@style/style_0x7f14023c" />
+  <style name="style_0x7f140232" parent="@style/style_0x7f14023d" />
+  <style name="style_0x7f140233" parent="@style/style_0x7f14023e" />
+  <style name="style_0x7f140234" parent="@style/style_0x7f14023f" />
+  <style name="style_0x7f140235" parent="@style/style_0x7f140240" />
+  <style name="style_0x7f140236" parent="@style/style_0x7f140241" />
+  <style name="style_0x7f140237" parent="@style/style_0x7f140254" />
+  <style name="style_0x7f140238" parent="@style/style_0x7f140255" />
+  <style name="style_0x7f14025a" parent="@style/style_0x7f140258" />
+  <style name="style_0x7f14032a" parent="@style/style_0x7f14032c" />
+  <style name="style_0x7f14032e" parent="@style/style_0x7f14032f" />
+  <style name="style_0x7f140337" parent="@style/style_0x7f140335" />
+  <style name="style_0x7f14033a" parent="@style/style_0x7f140338" />
+  <style name="style_0x7f140379" parent="@style/style_0x7f140375" />
+  <style name="style_0x7f140387" parent="@style/style_0x7f140385" />
+  <style name="style_0x7f14039e" parent="@style/style_0x7f14039f" />
+</resources>
