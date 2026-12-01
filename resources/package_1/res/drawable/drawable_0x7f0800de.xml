@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<animated-selector xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:state_checked="true"
+        android:id="@id/id_0x7f0b03ac"
+        android:drawable="@drawable/drawable_0x7f0800dd" />
+  <item android:id="@id/id_0x7f0b021e"
+        android:drawable="@drawable/drawable_0x7f0800dc" />
+  <transition android:drawable="@drawable/drawable_0x7f0800b9"
+              android:toId="@id/id_0x7f0b03ac"
+              android:fromId="@id/id_0x7f0b021e" />
+  <transition android:drawable="@drawable/drawable_0x7f0800ba"
+              android:toId="@id/id_0x7f0b021e"
+              android:fromId="@id/id_0x7f0b03ac" />
+</animated-selector>
