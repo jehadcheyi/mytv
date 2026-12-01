@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='utf-8' ?>
-<scale android:duration="100"
-       android:pivotX="50.0%"
-       android:pivotY="0.0%"
-       android:fromXScale="@dimen/dimen_0x7f0700be"
-       android:toXScale="100.0%"
-       android:fromYScale="@dimen/dimen_0x7f0700be"
-       android:toYScale="100.0%" xmlns:android="http://schemas.android.com/apk/res/android" />
