@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="horizontal"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <TextView android:textSize="14.0sp"
+            android:textColor="@color/color_0x7f06006d"
+            android:layout_gravity="center_horizontal"
+            android:id="@id/id_0x7f0b0375"
+            android:paddingLeft="4.0dp"
+            android:paddingTop="4.0dp"
+            android:paddingRight="4.0dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+  <SeekBar android:id="@id/id_0x7f0b023e"
+           android:paddingBottom="4.0dp"
+           android:layout_width="0.0dp"
+           android:layout_height="32.0dp"
+           android:layout_weight="1.0"
+           style="?android:attr/progressBarStyleHorizontal" />
+  <TextView android:textSize="14.0sp"
+            android:textColor="@color/color_0x7f06006d"
+            android:layout_gravity="center_horizontal"
+            android:id="@id/id_0x7f0b0374"
+            android:paddingLeft="4.0dp"
+            android:paddingTop="4.0dp"
+            android:paddingRight="4.0dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+</LinearLayout>

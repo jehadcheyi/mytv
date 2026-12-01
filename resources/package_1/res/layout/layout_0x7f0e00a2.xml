@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<merge android:layout_width="fill_parent"
+       android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <TextView android:id="@id/id_0x7f0b01cb"
+            style="?attr/attr_0x7f04039d" />
+  <ImageView android:layout_gravity="center_vertical"
+             android:id="@id/id_0x7f0b0299"
+             android:visibility="gone"
+             android:layout_width="@dimen/dimen_0x7f070187"
+             android:layout_height="@dimen/dimen_0x7f070187"
+             android:src="@drawable/drawable_0x7f0801ba"
+             android:scaleType="fitStart"
+             android:adjustViewBounds="true" />
+  <androidx.leanback.widget.MediaNowPlayingView android:layout_gravity="center_vertical"
+                        android:id="@id/id_0x7f0b02af"
+                        android:visibility="gone"
+                        android:layout_width="@dimen/dimen_0x7f070185"
+                        android:layout_height="@dimen/dimen_0x7f070185" />
+</merge>

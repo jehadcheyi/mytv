@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<TextView android:textAppearance="?attr/attr_0x7f040481"
+          android:textSize="56.0dp"
+          android:textColor="?attr/attr_0x7f0400e3"
+          android:gravity="center"
+          android:layout_width="@dimen/dimen_0x7f0701cf"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="4.0dp"
+          android:text="@string/string_0x7f130122"
+          android:maxEms="1"
+          android:includeFontPadding="false"
+          android:lineSpacingExtra="0.0dp"
+          android:importantForAccessibility="no" xmlns:android="http://schemas.android.com/apk/res/android" />

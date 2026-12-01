@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <androidx.leanback.widget.ResizingTextView android:id="@id/id_0x7f0b01f5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        style="?attr/attr_0x7f04013e" />
+  <TextView android:id="@id/id_0x7f0b01f4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="?attr/attr_0x7f04013d" />
+  <TextView android:id="@id/id_0x7f0b01f3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="?attr/attr_0x7f04013c" />
+</LinearLayout>

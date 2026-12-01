@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<com.google.android.material.button.MaterialButtonToggleGroup android:orientation="vertical"
+                      android:id="@id/id_0x7f0b0224"
+                      android:background="?attr/attr_0x7f0400eb"
+                      android:visibility="gone"
+                      android:layout_width="@dimen/dimen_0x7f0701d7"
+                      android:layout_height="@dimen/dimen_0x7f0701d5"
+                      android:contentDescription="@string/string_0x7f130123"
+                      android:layout_marginStart="@dimen/dimen_0x7f0701d6"
+                      app:attr_0x7f0400a0="@id/id_0x7f0b0222"
+                      app:attr_0x7f0402b6="@id/id_0x7f0b021f"
+                      app:attr_0x7f0402bb="id_0x7f0b0291"
+                      app:attr_0x7f040404="true"
+                      app:attr_0x7f040424="true" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <com.google.android.material.button.MaterialButton android:id="@id/id_0x7f0b0222"
+                        android:layout_width="wrap_content"
+                        android:text="@string/string_0x7f13012f"
+                        android:insetTop="8.0dp"
+                        app:attr_0x7f040409="?attr/attr_0x7f040408"
+                        style="?attr/attr_0x7f0402f2" />
+  <com.google.android.material.button.MaterialButton android:id="@id/id_0x7f0b0223"
+                        android:layout_width="wrap_content"
+                        android:text="@string/string_0x7f130133"
+                        android:insetBottom="8.0dp"
+                        app:attr_0x7f040409="?attr/attr_0x7f040408"
+                        style="?attr/attr_0x7f0402f2" />
+</com.google.android.material.button.MaterialButtonToggleGroup>

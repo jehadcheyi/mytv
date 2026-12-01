@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:gravity="center"
+              android:layout_width="fill_parent"
+              android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <Button android:layout_gravity="center"
+          android:id="@id/id_0x7f0b023d"
+          android:padding="16.0dp"
+          android:layout_width="150.0dp"
+          android:layout_height="wrap_content"
+          android:layout_margin="16.0dp"
+          android:text="Media Player" />
+  <Button android:layout_gravity="center"
+          android:id="@id/id_0x7f0b0143"
+          android:padding="16.0dp"
+          android:layout_width="150.0dp"
+          android:layout_height="wrap_content"
+          android:layout_margin="16.0dp"
+          android:text="Exo Player" />
+  <Button android:layout_gravity="center"
+          android:id="@id/id_0x7f0b01d5"
+          android:padding="16.0dp"
+          android:layout_width="150.0dp"
+          android:layout_height="wrap_content"
+          android:layout_margin="16.0dp"
+          android:text="JW Player" />
+</LinearLayout>

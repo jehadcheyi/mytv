@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<FrameLayout android:id="@id/id_0x7f0b02ac"
+             android:layout_width="fill_parent"
+             android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <androidx.leanback.widget.NonOverlappingFrameLayout android:id="@id/id_0x7f0b02ab"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent" />
+  <androidx.leanback.widget.NonOverlappingFrameLayout android:id="@id/id_0x7f0b02aa"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent" />
+</FrameLayout>

@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<RelativeLayout android:id="@id/id_0x7f0b0289"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <FrameLayout android:id="@id/id_0x7f0b006a"
+               android:visibility="gone"
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent" />
+  <ImageView android:id="@id/id_0x7f0b021b"
+             style="?attr/attr_0x7f040366" />
+  <LinearLayout android:id="@id/id_0x7f0b028e"
+                android:visibility="gone"
+                style="?attr/attr_0x7f040364">
+    <TextView android:id="@id/id_0x7f0b0376"
+              style="?attr/attr_0x7f04036b" />
+    <TextView android:id="@id/id_0x7f0b00ec"
+              style="?attr/attr_0x7f040363" />
+  </LinearLayout>
+  <FrameLayout android:id="@id/id_0x7f0b00cc"
+               android:visibility="gone"
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent"
+               android:layout_above="@id/id_0x7f0b0279"
+               android:layout_below="@id/id_0x7f0b028e"
+               android:layout_centerHorizontal="true" />
+  <FrameLayout android:id="@id/id_0x7f0b0279"
+               style="?attr/attr_0x7f040367">
+    <androidx.leanback.widget.PagingIndicator android:id="@id/id_0x7f0b028f"
+                          android:visibility="gone"
+                          style="?attr/attr_0x7f040368" />
+    <Button android:id="@id/id_0x7f0b008f"
+            android:visibility="gone"
+            style="?attr/attr_0x7f040369" />
+  </FrameLayout>
+  <FrameLayout android:id="@id/id_0x7f0b0170"
+               android:visibility="gone"
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent" />
+  <ImageView android:id="@id/id_0x7f0b0213"
+             style="?attr/attr_0x7f040365" />
+</RelativeLayout>
