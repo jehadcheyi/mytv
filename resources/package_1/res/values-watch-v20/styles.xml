@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <style name="style_0x7f140054" parent="@style/style_0x7f1400a0">
+    <item name="android:windowIsFloating">false</item>
+  </style>
+  <style name="style_0x7f14005b" parent="@style/style_0x7f1400a2">
+    <item name="android:windowIsFloating">false</item>
+  </style>
+  <style name="style_0x7f140077" parent="@style/style_0x7f1400a3">
+    <item name="android:windowIsFloating">false</item>
+  </style>
+</resources>

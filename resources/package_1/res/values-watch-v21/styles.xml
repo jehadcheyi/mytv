@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <style name="style_0x7f140054" parent="@style/style_0x7f14008d">
+    <item name="android:windowIsFloating">false</item>
+    <item name="android:windowElevation">0.0dp</item>
+  </style>
+  <style name="style_0x7f14005b" parent="@style/style_0x7f14008f">
+    <item name="android:windowIsFloating">false</item>
+    <item name="android:windowElevation">0.0dp</item>
+  </style>
+  <style name="style_0x7f140077" parent="@style/style_0x7f140094">
+    <item name="android:windowIsFloating">false</item>
+    <item name="android:windowElevation">0.0dp</item>
+  </style>
+</resources>

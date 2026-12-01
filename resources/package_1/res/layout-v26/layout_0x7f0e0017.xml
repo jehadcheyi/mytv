@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<androidx.appcompat.widget.ActionBarOverlayLayout android:id="@id/id_0x7f0b00e6"
+                      android:fitsSystemWindows="true"
+                      android:layout_width="fill_parent"
+                      android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <include layout="@layout/layout_0x7f0e0014" />
+  <androidx.appcompat.widget.ActionBarContainer android:gravity="top"
+                        android:id="@id/id_0x7f0b0039"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentTop="true"
+                        android:touchscreenBlocksFocus="true"
+                        android:keyboardNavigationCluster="true"
+                        style="?attr/attr_0x7f040005">
+    <androidx.appcompat.widget.Toolbar android:id="@id/id_0x7f0b0037"
+                          android:layout_width="fill_parent"
+                          android:layout_height="wrap_content"
+                          app:attr_0x7f04034d="@string/string_0x7f130001"
+                          style="?attr/attr_0x7f0404c0" />
+    <androidx.appcompat.widget.ActionBarContextView android:theme="?attr/attr_0x7f040009"
+                          android:id="@id/id_0x7f0b003f"
+                          android:visibility="gone"
+                          android:layout_width="fill_parent"
+                          android:layout_height="wrap_content"
+                          style="?attr/attr_0x7f04001b" />
+  </androidx.appcompat.widget.ActionBarContainer>
+</androidx.appcompat.widget.ActionBarOverlayLayout>

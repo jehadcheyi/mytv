@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <style name="style_0x7f140052" parent="@style/style_0x7f14009d" />
+  <style name="style_0x7f140059" parent="@style/style_0x7f14009e" />
+  <style name="style_0x7f14008b" parent="@style/style_0x7f14025d">
+    <item name="android:backgroundDimAmount">0.32</item>
+    <item name="android:checkedTextViewStyle">@style/style_0x7f14034b</item>
+    <item name="android:dialogCornerRadius">@null</item>
+    <item name="attr_0x7f040029">@style/style_0x7f14011e</item>
+    <item name="attr_0x7f040083">@style/style_0x7f140343</item>
+    <item name="attr_0x7f040084">@style/style_0x7f140343</item>
+    <item name="attr_0x7f040085">@style/style_0x7f140344</item>
+    <item name="attr_0x7f040086">@style/style_0x7f140343</item>
+    <item name="attr_0x7f0402ed">@style/style_0x7f14011f</item>
+  </style>
+  <style name="style_0x7f14009d" parent="@style/style_0x7f14009a">
+    <item name="attr_0x7f04013f">?android:attr/dialogCornerRadius</item>
+  </style>
+  <style name="style_0x7f14009e" parent="@style/style_0x7f14009b">
+    <item name="attr_0x7f04013f">?android:attr/dialogCornerRadius</item>
+  </style>
+</resources>
