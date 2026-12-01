@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="horizontal"
+              android:id="@id/id_0x7f0b0247"
+              android:paddingTop="@dimen/dimen_0x7f07023d"
+              android:paddingBottom="@dimen/dimen_0x7f07023b"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <FrameLayout android:layout_width="0.0dp"
+               android:layout_height="fill_parent"
+               android:layout_weight="1.0">
+    <com.google.android.material.button.MaterialButton android:gravity="center|start"
+                          android:layout_gravity="start"
+                          android:id="@id/id_0x7f0b0248"
+                          android:layout_width="wrap_content"
+                          android:layout_height="@dimen/dimen_0x7f07023c"
+                          android:insetTop="0.0dp"
+                          android:insetBottom="0.0dp"
+                          app:attr_0x7f040219="@drawable/drawable_0x7f0801e0"
+                          app:attr_0x7f04021b="id_0x7f0b034b"
+                          app:attr_0x7f04021c="4.0dp"
+                          style="?attr/attr_0x7f040302" />
+  </FrameLayout>
+  <com.google.android.material.button.MaterialButton android:gravity="center"
+                        android:id="@id/id_0x7f0b024a"
+                        android:layout_width="@dimen/dimen_0x7f070275"
+                        android:layout_height="@dimen/dimen_0x7f07023c"
+                        android:insetTop="0.0dp"
+                        android:insetBottom="0.0dp"
+                        android:contentDescription="@string/string_0x7f130148"
+                        app:attr_0x7f040219="@drawable/drawable_0x7f0801de"
+                        style="?attr/attr_0x7f0402ff" />
+  <com.google.android.material.button.MaterialButton android:gravity="center"
+                        android:id="@id/id_0x7f0b0249"
+                        android:layout_width="@dimen/dimen_0x7f070275"
+                        android:layout_height="@dimen/dimen_0x7f07023c"
+                        android:insetTop="0.0dp"
+                        android:insetBottom="0.0dp"
+                        android:contentDescription="@string/string_0x7f130147"
+                        app:attr_0x7f040219="@drawable/drawable_0x7f0801dd"
+                        style="?attr/attr_0x7f0402ff" />
+</LinearLayout>

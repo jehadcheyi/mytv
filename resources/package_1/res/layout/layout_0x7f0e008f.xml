@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<FrameLayout android:id="@id/id_0x7f0b0122"
+             android:focusable="true"
+             android:focusableInTouchMode="true"
+             android:nextFocusLeft="@id/id_0x7f0b0122"
+             android:nextFocusRight="@id/id_0x7f0b0122"
+             android:nextFocusUp="@id/id_0x7f0b0122"
+             android:nextFocusDown="@id/id_0x7f0b0122"
+             android:descendantFocusability="afterDescendants"
+             android:layout_width="fill_parent"
+             android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <LinearLayout android:layout_gravity="center"
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+    <ImageView android:layout_gravity="center"
+               android:id="@id/id_0x7f0b01b0"
+               android:visibility="gone"
+               android:layout_width="wrap_content"
+               android:layout_height="@dimen/dimen_0x7f07012e" />
+    <TextView android:layout_gravity="center"
+              android:id="@id/id_0x7f0b023f"
+              android:visibility="gone"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:maxWidth="@dimen/dimen_0x7f07012f"
+              style="?attr/attr_0x7f04017f" />
+    <Button android:layout_gravity="center"
+            android:id="@id/id_0x7f0b0085"
+            android:visibility="gone"
+            android:nextFocusLeft="@id/id_0x7f0b0085"
+            android:nextFocusRight="@id/id_0x7f0b0085"
+            android:nextFocusUp="@id/id_0x7f0b0085"
+            android:nextFocusDown="@id/id_0x7f0b0085"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="?android:attr/buttonStyle" />
+  </LinearLayout>
+</FrameLayout>

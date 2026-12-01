@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<view android:layout_gravity="start"
+      android:id="@id/id_0x7f0b02f5"
+      android:scrollbars="vertical"
+      android:fadingEdge="none"
+      android:clipToPadding="false"
+      android:layout_width="fill_parent"
+      android:layout_height="fill_parent"
+      android:cacheColorHint="@null"
+      android:divider="?attr/attr_0x7f0402de"
+      android:overScrollMode="ifContentScrolls"
+      android:textAlignment="viewStart"
+      app:attr_0x7f040373="@dimen/dimen_0x7f070020"
+      app:attr_0x7f040379="@dimen/dimen_0x7f070021"
+      class="androidx.appcompat.app.AlertController$RecycleListView"
+      style="@style/style_0x7f1402b9" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

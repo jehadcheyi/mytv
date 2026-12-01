@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent"
+                      android:layout_height="fill_parent"
+                      app:attr_0x7f040296="@string/string_0x7f130026" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <TextView android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hello World!"
+            app:attr_0x7f04029e="id_0x7f0b0291"
+            app:attr_0x7f0402b1="id_0x7f0b0291"
+            app:attr_0x7f0402b5="id_0x7f0b0291"
+            app:attr_0x7f0402bb="id_0x7f0b0291" />
+</androidx.constraintlayout.widget.ConstraintLayout>

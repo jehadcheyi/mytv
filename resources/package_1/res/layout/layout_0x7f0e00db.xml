@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<androidx.appcompat.widget.AppCompatTextView android:textAppearance="@style/style_0x7f1401a7"
+                      android:textColor="@color/color_0x7f060153"
+                      android:id="@id/id_0x7f0b01e2"
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content"
+                      android:layout_marginTop="16.0dp"
+                      android:fontFamily="@font/font_0x7f090006"
+                      android:layout_marginStart="8.0dp"
+                      android:layout_marginEnd="8.0dp" xmlns:android="http://schemas.android.com/apk/res/android" />

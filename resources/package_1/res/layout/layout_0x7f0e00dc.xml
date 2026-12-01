@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<com.ngc.fasttv.uiComponents.FocusableFrameLayout android:id="@id/id_0x7f0b02d0"
+                      android:tag="layout/movie_list_item_0"
+                      android:focusable="true"
+                      android:focusableInTouchMode="true"
+                      android:clickable="true"
+                      android:layout_width="@dimen/dimen_0x7f0701f3"
+                      android:layout_height="@dimen/dimen_0x7f0701f2"
+                      android:layout_marginTop="@dimen/dimen_0x7f0701f5"
+                      android:foreground="@drawable/drawable_0x7f0801e4"
+                      android:layout_marginStart="@dimen/dimen_0x7f0701f4"
+                      android:layout_marginEnd="@dimen/dimen_0x7f0701f4" xmlns:android="http://schemas.android.com/apk/res/android">
+  <ImageView android:layout_gravity="center|end|top"
+             android:id="@id/id_0x7f0b01b8"
+             android:background="@drawable/drawable_0x7f0801e3"
+             android:focusable="false"
+             android:clickable="false"
+             android:layout_width="fill_parent"
+             android:layout_height="fill_parent"
+             android:scaleType="centerCrop"
+             android:adjustViewBounds="true"
+             android:contentDescription="@string/string_0x7f130138" />
+</com.ngc.fasttv.uiComponents.FocusableFrameLayout>

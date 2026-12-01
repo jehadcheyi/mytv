@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<androidx.appcompat.widget.AlertDialogLayout android:gravity="center|start|top"
+                      android:orientation="vertical"
+                      android:id="@id/id_0x7f0b0292"
+                      android:layout_width="fill_parent"
+                      android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <include layout="@layout/layout_0x7f0e000a" />
+  <FrameLayout android:id="@id/id_0x7f0b00cb"
+               android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:minHeight="48.0dp">
+    <View android:layout_gravity="top"
+          android:id="@id/id_0x7f0b02e0"
+          android:background="?attr/attr_0x7f0400db"
+          android:visibility="gone"
+          android:layout_width="fill_parent"
+          android:layout_height="1.0dp" />
+    <androidx.core.widget.NestedScrollView android:id="@id/id_0x7f0b02e1"
+                          android:clipToPadding="false"
+                          android:layout_width="fill_parent"
+                          android:layout_height="wrap_content">
+      <LinearLayout android:orientation="vertical"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+        <android.widget.Space android:id="@id/id_0x7f0b034d"
+                              android:visibility="gone"
+                              android:layout_width="fill_parent"
+                              android:layout_height="@dimen/dimen_0x7f070025" />
+        <TextView android:id="@android:id/message"
+                  android:paddingLeft="?attr/attr_0x7f040144"
+                  android:paddingRight="?attr/attr_0x7f040144"
+                  android:layout_width="fill_parent"
+                  android:layout_height="wrap_content"
+                  style="@style/style_0x7f1401a5" />
+        <android.widget.Space android:id="@id/id_0x7f0b034c"
+                              android:visibility="gone"
+                              android:layout_width="fill_parent"
+                              android:layout_height="@dimen/dimen_0x7f070025" />
+      </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <View android:layout_gravity="bottom"
+          android:id="@id/id_0x7f0b02df"
+          android:background="?attr/attr_0x7f0400db"
+          android:visibility="gone"
+          android:layout_width="fill_parent"
+          android:layout_height="1.0dp" />
+  </FrameLayout>
+  <FrameLayout android:id="@id/id_0x7f0b00de"
+               android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:minHeight="48.0dp">
+    <FrameLayout android:id="@id/id_0x7f0b00dd"
+                 android:layout_width="fill_parent"
+                 android:layout_height="wrap_content" />
+  </FrameLayout>
+  <include android:layout_width="fill_parent"
+           android:layout_height="wrap_content"
+           layout="@layout/layout_0x7f0e0008" />
+</androidx.appcompat.widget.AlertDialogLayout>
